@@ -1,0 +1,15 @@
+{
+  "name": "cbcc",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node index.js",
+    "browser:install": "powershell.exe -NoProfile -File ./install-browser.ps1",
+    "bank:build": "node build-bank.js",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "jquery": "^3.7.1",
+    "playwright": "^1.65.2"
+  }
+}

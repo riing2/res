@@ -1,0 +1,944 @@
+{
+  "section": 1,
+  "title": "Chuyên đề 1. Khái niệm chung về khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số",
+  "url": "https://cbcc.binhdanhocvuso.gov.vn/courses/course-v1:BanTCTW+NQ57-P1+2026-1/courseware/9ccef065edf44abfb556464d289004c3/f6d5a3485db14249b2832706c20908f4/",
+  "questionCount": 78,
+  "questions": [
+    {
+      "number": 1,
+      "label": "Câu hỏi #98b8e9",
+      "text": "Việc Thủ tướng Chính phủ giao các bài toán lớn của quốc gia cho bộ, cơ quan chủ trì thể hiện bước chuyển nào?",
+      "choices": [
+        "Từ số hóa dữ liệu sang số hóa quy trình, chuyển đổi mô hình",
+        "Từ ưu đãi chung cho doanh nghiệp công nghệ cao sang hỗ trợ khởi nghiệp sáng tạo theo từng lĩnh vực",
+        "Từ nghiên cứu cơ bản sang nghiên cứu ứng dụng, phát triển công nghệ, hoàn thiện kỹ thuật và thương mại hóa",
+        "Từ xác định hướng ưu tiên sang tổ chức thực hiện theo bài toán, gắn sản phẩm và cơ quan chịu trách nhiệm"
+      ],
+      "answer": "Từ xác định hướng ưu tiên sang tổ chức thực hiện theo bài toán, gắn sản phẩm và cơ quan chịu trách nhiệm"
+    },
+    {
+      "number": 2,
+      "label": "Câu hỏi #b9e6c0",
+      "text": "Tài liệu dẫn thông điệp nào của Bộ Khoa học và Công nghệ về chuyển đổi số?",
+      "choices": [
+        "Chuyển đổi số không phải là số hóa quy trình cũ mà là tạo ra cách làm mới bằng công nghệ số",
+        "Chuyển đổi số là đưa toàn bộ quy trình cũ lên môi trường số để xử lý nhanh hơn",
+        "Chuyển đổi số chủ yếu là việc của cơ quan công nghệ thông tin trong mỗi bộ, ngành",
+        "Chuyển đổi số bắt đầu từ việc trang bị thiết bị và phần mềm hàng đầu cho cơ quan"
+      ],
+      "answer": "Chuyển đổi số không phải là số hóa quy trình cũ mà là tạo ra cách làm mới bằng công nghệ số"
+    },
+    {
+      "number": 3,
+      "label": "Câu hỏi #8bf1ef",
+      "text": "Trong ví dụ dạy học mà tài liệu nêu, việc dạy trên nền tảng trực tuyến (MS Teams) trong khi quy trình dạy giữ nguyên thuộc cấp độ nào?",
+      "choices": [
+        "Số hóa dữ liệu",
+        "Số hóa quy trình",
+        "Xây dựng nền tảng số",
+        "Chuyển đổi mô hình hoạt động"
+      ],
+      "answer": "Số hóa quy trình"
+    },
+    {
+      "number": 4,
+      "label": "Câu hỏi #b11535",
+      "text": "Theo Luật Khoa học, công nghệ và đổi mới sáng tạo, khoa học là gì?",
+      "choices": [
+        "Hệ thống tri thức về bản chất, quy luật tồn tại và phát triển của sự vật, hiện tượng tự nhiên, xã hội và tư duy",
+        "Hoạt động tạo ra sản phẩm, dịch vụ, quy trình, mô hình kinh doanh mới hoặc cải tiến đáng kể",
+        "Quá trình tìm tòi, khám phá, tạo ra tri thức mới hoặc mở rộng tri thức đã có",
+        "Tập hợp các giải pháp kỹ thuật, quy trình, công cụ, bao gồm cả bí quyết, được tạo ra bởi ứng dụng tri thức khoa học, kinh nghiệm"
+      ],
+      "answer": "Hệ thống tri thức về bản chất, quy luật tồn tại và phát triển của sự vật, hiện tượng tự nhiên, xã hội và tư duy"
+    },
+    {
+      "number": 5,
+      "label": "Câu hỏi #92024f",
+      "text": "Với nhiệm vụ nghiên cứu ứng dụng, phát triển công nghệ như thiết bị cảm biến cảnh báo sớm sâu bệnh trong tài liệu, đâu là bằng chứng nghiệm thu?",
+      "choices": [
+        "Số người học đạt trên hệ thống và số phiếu giao nhiệm vụ đạt",
+        "Số bài báo trên tạp chí quốc tế và số trích dẫn sau 3 năm",
+        "Số xã áp dụng và số hồ sơ không phải nộp bản sao giấy tờ",
+        "Mức TRL đạt được, đơn đăng ký sáng chế và hợp đồng chuyển giao"
+      ],
+      "answer": "Mức TRL đạt được, đơn đăng ký sáng chế và hợp đồng chuyển giao"
+    },
+    {
+      "number": 6,
+      "label": "Câu hỏi #dde3d6",
+      "text": "Theo tài liệu, Uber, Grab, Airbnb tạo ra giá trị chủ yếu bằng cách nào?",
+      "choices": [
+        "Chuyển hóa mô hình ngôn ngữ lớn thành trợ lý ảo",
+        "Thiết kế lại quy trình để người dân chỉ nộp hồ sơ một lần",
+        "Phát minh công nghệ nền tảng mới từ nghiên cứu cơ bản",
+        "Kết hợp công nghệ sẵn có thành mô hình kinh doanh mới"
+      ],
+      "answer": "Kết hợp công nghệ sẵn có thành mô hình kinh doanh mới"
+    },
+    {
+      "number": 7,
+      "label": "Câu hỏi #1b4d41",
+      "text": "Theo Luật Chuyển đổi số, “mô hình tổ chức và vận hành của cơ quan nhà nước trên môi trường số, dựa trên dữ liệu số, hạ tầng số, hệ thống số và nền tảng số” là khái niệm nào?",
+      "choices": [
+        "Kinh tế số",
+        "Nền tảng số",
+        "Chính phủ số",
+        "Xã hội số"
+      ],
+      "answer": "Chính phủ số"
+    },
+    {
+      "number": 8,
+      "label": "Câu hỏi #66070b",
+      "text": "Trong ví dụ điện học, việc chế thử bóng đèn dây tóc để đánh giá thiết kế, hiệu suất, độ bền thuộc bước nào của chuỗi năm bước từ tri thức đến sản phẩm?",
+      "choices": [
+        "Thương mại hóa",
+        "Hoàn thiện kỹ thuật, sản xuất",
+        "Phát triển công nghệ",
+        "Nghiên cứu ứng dụng"
+      ],
+      "answer": "Phát triển công nghệ"
+    },
+    {
+      "number": 9,
+      "label": "Câu hỏi #b02c3c",
+      "text": "Vì sao tài liệu gọi đổi mới sáng tạo là “cầu nối”?",
+      "choices": [
+        "Vì đổi mới sáng tạo đưa tri thức, công nghệ thành giá trị",
+        "Vì đổi mới sáng tạo là thị trường lớn cho sản phẩm công nghệ số",
+        "Vì đổi mới sáng tạo kết nối các tầng thiết bị, dữ liệu, ứng dụng",
+        "Vì đổi mới sáng tạo tạo ra tri thức mới, công nghệ mới"
+      ],
+      "answer": "Vì đổi mới sáng tạo đưa tri thức, công nghệ thành giá trị"
+    },
+    {
+      "number": 10,
+      "label": "Câu hỏi #019687",
+      "text": "Một đơn vị báo cáo hoàn thành trung tâm điều hành thông minh khi đã lắp màn hình, kết nối camera, khai trương, nhưng sau sáu tháng chưa có quyết định điều hành nào dựa trên dữ liệu của trung tâm. Theo tài liệu, khi nào nhiệm vụ này mới hoàn thành?",
+      "choices": [
+        "Khi đã tổ chức khai trương và nghiệm thu đủ màn hình, thiết bị theo hợp đồng",
+        "Khi đã kết nối đủ camera và màn hình trên toàn địa bàn tỉnh",
+        "Khi có chỉ số hiệu quả như thời gian xử lý sự cố giảm, phản ánh được giải quyết",
+        "Khi đã ban hành quy chế vận hành và phân công cán bộ trực trung tâm điều hành"
+      ],
+      "answer": "Khi có chỉ số hiệu quả như thời gian xử lý sự cố giảm, phản ánh được giải quyết"
+    },
+    {
+      "number": 11,
+      "label": "Câu hỏi #556308",
+      "text": "Theo tài liệu, sơ đồ 4 khối, 12 nội dung nên được hiểu thế nào?",
+      "choices": [
+        "Chỉ áp dụng cho doanh nghiệp khởi nghiệp sáng tạo",
+        "Là trình tự bắt buộc, phải đi đủ từ nghiên cứu cơ bản",
+        "Chỉ áp dụng cho chuyển đổi số quốc gia",
+        "Là một con đường điển hình, không phải con đường duy nhất"
+      ],
+      "answer": "Là một con đường điển hình, không phải con đường duy nhất"
+    },
+    {
+      "number": 12,
+      "label": "Câu hỏi #f62aa8",
+      "text": "Khái niệm nào được định nghĩa là “tập hợp các giải pháp kỹ thuật, quy trình, công cụ, bao gồm cả bí quyết, được tạo ra bởi ứng dụng tri thức khoa học, kinh nghiệm”?",
+      "choices": [
+        "Nghiên cứu và phát triển",
+        "Khoa học",
+        "Công nghệ",
+        "Đổi mới sáng tạo"
+      ],
+      "answer": "Công nghệ"
+    },
+    {
+      "number": 13,
+      "label": "Câu hỏi #5eebb6",
+      "text": "Trong 12 nội dung triển khai, nội dung “chính sách hỗ trợ sản phẩm đầu ra” có yêu cầu chủ yếu là gì?",
+      "choices": [
+        "Rút ngắn thời gian thẩm định sở hữu trí tuệ",
+        "Kết nối cung – cầu khoa học, công nghệ thực chất",
+        "Ươm tạo, hỗ trợ chuyển giao công nghệ, khởi nghiệp",
+        "Được xem xét đặt hàng, mua sắm; hỗ trợ thương mại hóa"
+      ],
+      "answer": "Được xem xét đặt hàng, mua sắm; hỗ trợ thương mại hóa"
+    },
+    {
+      "number": 14,
+      "label": "Câu hỏi #8f1c8f",
+      "text": "Theo Luật Chuyển đổi số, “hệ thống thông tin tạo môi trường số cho phép các bên thực hiện giao dịch hoặc cung cấp, sử dụng, phát triển sản phẩm, dịch vụ” là khái niệm nào?",
+      "choices": [
+        "Chính phủ số",
+        "Kinh tế số",
+        "Môi trường số",
+        "Nền tảng số"
+      ],
+      "answer": "Nền tảng số"
+    },
+    {
+      "number": 15,
+      "label": "Câu hỏi #2b0660",
+      "text": "Theo tài liệu, Bộ Khoa học và Công nghệ được giao rà soát, cập nhật bộ tiêu chí đánh giá hiệu quả của khoa học, công nghệ, đổi mới sáng tạo, chuyển đổi số theo hướng nào?",
+      "choices": [
+        "Làm rõ chỉ tiêu gắn với R&D, thương mại hóa, năng suất lao động, TFP, tăng trưởng",
+        "Giao từng bộ, ngành, địa phương tự xây dựng bộ tiêu chí đánh giá riêng",
+        "Bổ sung các chỉ tiêu về số văn bản được ban hành, số hội nghị quán triệt",
+        "Chuyển sang đánh giá chủ yếu theo tiến độ hành chính của từng nhiệm vụ"
+      ],
+      "answer": "Làm rõ chỉ tiêu gắn với R&D, thương mại hóa, năng suất lao động, TFP, tăng trưởng"
+    },
+    {
+      "number": 16,
+      "label": "Câu hỏi #a1ebca",
+      "text": "Khi kiểm đếm theo sản phẩm và tác động, Cơ quan Thường trực Ban Chỉ đạo xem xét những nội dung nào?",
+      "choices": [
+        "Số lượt học, số chứng nhận được cấp, số học viên hoàn thành khóa học, số lớp bồi dưỡng đã mở",
+        "Nguồn lực, sản phẩm, đơn vị sử dụng, doanh thu hoặc chi phí tiết kiệm, năng suất, khả năng nhân rộng",
+        "Số đề tài được phê duyệt, số kinh phí giải ngân, số báo cáo nộp đúng hạn, số hồ sơ đã nghiệm thu",
+        "Số hội nghị đã tổ chức, số văn bản được ban hành, số lượt tuyên truyền, số đoàn kiểm tra đã thành lập"
+      ],
+      "answer": "Nguồn lực, sản phẩm, đơn vị sử dụng, doanh thu hoặc chi phí tiết kiệm, năng suất, khả năng nhân rộng"
+    },
+    {
+      "number": 17,
+      "label": "Câu hỏi #46ac61",
+      "text": "Theo tài liệu, phát triển công nghệ (triển khai thực nghiệm) có đặc điểm nào?",
+      "choices": [
+        "Đầu ra là sáng chế, giải pháp kỹ thuật; tài trợ từ Nhà nước và doanh nghiệp",
+        "Đầu ra là tri thức mới; nguồn tài trợ chủ yếu là quỹ khoa học",
+        "Đầu ra là mẫu thử, nguyên mẫu, quy trình, tiêu chuẩn; chủ thể và nguồn tài trợ chủ yếu là doanh nghiệp",
+        "Đầu ra là công bố khoa học, tri thức mới; chủ thể chính là trường đại học, viện nghiên cứu công lập"
+      ],
+      "answer": "Đầu ra là mẫu thử, nguyên mẫu, quy trình, tiêu chuẩn; chủ thể và nguồn tài trợ chủ yếu là doanh nghiệp"
+    },
+    {
+      "number": 18,
+      "label": "Câu hỏi #9566f8",
+      "text": "Loại hình nào có mức bất định rất cao, chủ thể chính là trường đại học, viện nghiên cứu, nguồn tài trợ chủ yếu là ngân sách nhà nước, quỹ khoa học?",
+      "choices": [
+        "Thương mại hóa",
+        "Phát triển công nghệ (triển khai thực nghiệm)",
+        "Nghiên cứu ứng dụng",
+        "Nghiên cứu cơ bản"
+      ],
+      "answer": "Nghiên cứu cơ bản"
+    },
+    {
+      "number": 19,
+      "label": "Câu hỏi #630c50",
+      "text": "Trong mô hình sáu tầng, định danh điện tử, chữ ký số, cơ chế thử nghiệm có kiểm soát thuộc tầng nào?",
+      "choices": [
+        "Dữ liệu",
+        "Nhân lực chuyển đổi số",
+        "Ứng dụng",
+        "Hành lang pháp lý"
+      ],
+      "answer": "Hành lang pháp lý"
+    },
+    {
+      "number": 20,
+      "label": "Câu hỏi #cc927e",
+      "text": "Theo bảng so sánh ba lĩnh vực trong tài liệu, chủ thể nòng cốt của đổi mới sáng tạo là ai?",
+      "choices": [
+        "Nhà khoa học, viện, trường, bộ phận R&D",
+        "Doanh nghiệp, người dân, khu vực công",
+        "Mọi cơ quan, tổ chức, doanh nghiệp, người dân",
+        "Quỹ đầu tư và tổ chức trung gian"
+      ],
+      "answer": "Doanh nghiệp, người dân, khu vực công"
+    },
+    {
+      "number": 21,
+      "label": "Câu hỏi #ae99be",
+      "text": "Tỉnh X đề xuất xây dựng nền tảng sổ sức khỏe điện tử của tỉnh, đề nghị ưu đãi vì dùng dữ liệu lớn. Theo ví dụ trong tài liệu, kết luận đúng là gì?",
+      "choices": [
+        "Đề xuất bổ sung vào danh mục bài toán lớn của quốc gia",
+        "Xếp vào sản phẩm công nghệ chiến lược và đặt hàng doanh nghiệp xây dựng",
+        "Được hưởng ưu đãi vì nền tảng thuộc nhóm công nghệ chiến lược dữ liệu lớn",
+        "Không xây dựng riêng; kết nối dữ liệu y tế trên địa bàn vào nền tảng quốc gia"
+      ],
+      "answer": "Không xây dựng riêng; kết nối dữ liệu y tế trên địa bàn vào nền tảng quốc gia"
+    },
+    {
+      "number": 22,
+      "label": "Câu hỏi #a7dbff",
+      "text": "Nếu khoa học trả lời câu hỏi “vì sao, thế nào” thì công nghệ trả lời câu hỏi nào?",
+      "choices": [
+        "“Có ổn định, sản xuất quy mô lớn được không”",
+        "“Làm ra cái gì, làm bằng cách nào”",
+        "“Có hoạt động được không”",
+        "“Dùng vào việc gì”"
+      ],
+      "answer": "“Làm ra cái gì, làm bằng cách nào”"
+    },
+    {
+      "number": 23,
+      "label": "Câu hỏi #bd8e1c",
+      "text": "Theo Luật Công nghệ cao năm 2025, công nghệ chiến lược là gì?",
+      "choices": [
+        "Hoạt động tạo ra sản phẩm, dịch vụ, quy trình, mô hình kinh doanh mới hoặc cải tiến đáng kể so với cái đã có",
+        "Tập hợp các giải pháp kỹ thuật, quy trình, công cụ, bao gồm cả bí quyết, được tạo ra bởi ứng dụng tri thức khoa học, kinh nghiệm",
+        "Hệ thống thông tin tạo môi trường số cho phép các bên giao dịch hoặc cung cấp, sử dụng sản phẩm, dịch vụ",
+        "Công nghệ đột phá, lan tỏa, được Nhà nước tập trung đầu tư vì tự chủ công nghệ, cạnh tranh quốc gia, quốc phòng, an ninh"
+      ],
+      "answer": "Công nghệ đột phá, lan tỏa, được Nhà nước tập trung đầu tư vì tự chủ công nghệ, cạnh tranh quốc gia, quốc phòng, an ninh"
+    },
+    {
+      "number": 24,
+      "label": "Câu hỏi #cac971",
+      "text": "Theo Báo cáo sơ kết 1 năm 6 tháng mà tài liệu dẫn, việc ban hành văn bản, hoàn thành thủ tục hoặc đưa hệ thống vào sử dụng được nhìn nhận thế nào?",
+      "choices": [
+        "Là tác động cuối cùng cần đo",
+        "Không được đồng nhất với hoàn thành nhiệm vụ",
+        "Được coi là hoàn thành nếu đúng tiến độ đã giao",
+        "Là điều kiện đủ để nghiệm thu nhiệm vụ"
+      ],
+      "answer": "Không được đồng nhất với hoàn thành nhiệm vụ"
+    },
+    {
+      "number": 25,
+      "label": "Câu hỏi #c01274",
+      "text": "Một dự án đã có mẫu thử kỹ thuật (mẫu 1) và đang ký hợp đồng với nhà cung cấp. Theo bảng giai đoạn phát triển trong tài liệu, loại hình tài trợ chủ yếu phù hợp là gì?",
+      "choices": [
+        "Niêm yết, mua bán – sáp nhập",
+        "Nhà đầu tư “thiên thần”",
+        "Quỹ đầu tư mạo hiểm giai đoạn đầu",
+        "Tài trợ phát triển"
+      ],
+      "answer": "Quỹ đầu tư mạo hiểm giai đoạn đầu"
+    },
+    {
+      "number": 26,
+      "label": "Câu hỏi #de8eec",
+      "text": "Một dự án vừa hoàn thành mẫu thử nguyên lý (mẫu 0) và đang thành lập đội ngũ. Theo bảng giai đoạn phát triển trong tài liệu, loại hình tài trợ chủ yếu phù hợp là gì?",
+      "choices": [
+        "Nhà đầu tư “thiên thần”",
+        "Bạn bè, gia đình, đồng sáng lập",
+        "Quỹ đầu tư tư nhân, tài trợ dự án",
+        "Quỹ đầu tư mạo hiểm giai đoạn đầu"
+      ],
+      "answer": "Nhà đầu tư “thiên thần”"
+    },
+    {
+      "number": 27,
+      "label": "Câu hỏi #bb253c",
+      "text": "Theo tài liệu, chuyển đổi số giữ vị trí nào trong chuỗi khoa học, công nghệ, đổi mới sáng tạo?",
+      "choices": [
+        "Vừa là “thị trường” cho sản phẩm công nghệ số, vừa là “hạ tầng” cho cả chuỗi",
+        "Là “nguồn cung” tri thức, công nghệ mới cho các khâu sau của chuỗi",
+        "Là khâu cuối của chuỗi, chỉ bắt đầu khi đã có kết quả nghiên cứu cơ bản",
+        "Là “cầu nối” đưa tri thức, công nghệ thành giá trị"
+      ],
+      "answer": "Vừa là “thị trường” cho sản phẩm công nghệ số, vừa là “hạ tầng” cho cả chuỗi"
+    },
+    {
+      "number": 28,
+      "label": "Câu hỏi #10aef3",
+      "text": "Chương trình EUV của ASML mất 13 năm mới đưa hệ thống tiền sản xuất đến khách hàng, thêm 9 năm mới sản xuất hàng loạt. Tài liệu rút ra bài học nào từ chi tiết này?",
+      "choices": [
+        "Công nghệ chiến lược gắn với an ninh, tự chủ",
+        "Kiên trì và chấp nhận độ trễ",
+        "Hợp tác “ba nhà” ở quy mô quốc tế",
+        "Nhà nước là khách hàng đầu tiên"
+      ],
+      "answer": "Kiên trì và chấp nhận độ trễ"
+    },
+    {
+      "number": 29,
+      "label": "Câu hỏi #b5f6e5",
+      "text": "Trong hệ sinh thái đổi mới sáng tạo, Nhà nước làm những việc gì?",
+      "choices": [
+        "Kiến tạo thể chế, đầu tư hạ tầng, đặt hàng",
+        "Ươm tạo, môi giới, định giá công nghệ",
+        "Cung cấp vốn cho các giai đoạn phát triển",
+        "Cung cấp nguồn tri thức, nhân lực"
+      ],
+      "answer": "Kiến tạo thể chế, đầu tư hạ tầng, đặt hàng"
+    },
+    {
+      "number": 30,
+      "label": "Câu hỏi #b9b29",
+      "text": "Một cơ quan đề xuất ứng dụng trí tuệ nhân tạo trong dịch vụ công và đề nghị ưu đãi như sản phẩm công nghệ chiến lược. Theo nguyên tắc sử dụng danh mục trong tài liệu, nhận định nào đúng?",
+      "choices": [
+        "Ứng dụng trong khu vực công không cần xác định thuộc danh mục nào",
+        "Ứng dụng có dùng công nghệ chiến lược không đương nhiên là sản phẩm công nghệ chiến lược",
+        "Mọi ứng dụng trí tuệ nhân tạo trong dịch vụ công đều là sản phẩm công nghệ chiến lược",
+        "Chỉ cần thuộc danh mục là được hưởng ưu đãi ngay"
+      ],
+      "answer": "Ứng dụng có dùng công nghệ chiến lược không đương nhiên là sản phẩm công nghệ chiến lược"
+    },
+    {
+      "number": 31,
+      "label": "Câu hỏi #6baa",
+      "text": "Theo bảng so sánh trong tài liệu, công nghệ EUV của ASML là ví dụ của lĩnh vực có mức rủi ro và thước đo tiêu biểu nào?",
+      "choices": [
+        "Rủi ro trung bình đến cao, chủ yếu về thị trường; đo bằng doanh thu từ sản phẩm mới",
+        "Rủi ro cao, có độ trễ; đo bằng tỷ lệ doanh nghiệp có đổi mới sáng tạo, doanh thu từ sản phẩm mới",
+        "Rủi ro cao, có độ trễ; đo bằng chất lượng tri thức, mức độ làm chủ, chuyển giao",
+        "Rủi ro thấp đến trung bình; đo bằng thời gian, chi phí được cắt giảm"
+      ],
+      "answer": "Rủi ro cao, có độ trễ; đo bằng chất lượng tri thức, mức độ làm chủ, chuyển giao"
+    },
+    {
+      "number": 32,
+      "label": "Câu hỏi #ab8",
+      "text": "Theo tài liệu, nguyên nhân phổ biến khiến chuyển đổi số thất bại là gì?",
+      "choices": [
+        "Chưa số hóa đủ dữ liệu giấy sang dạng số",
+        "Tập trung vào “chuyển đổi” nhiều hơn là vào “số”",
+        "Thiếu kinh phí mua phần mềm hàng đầu",
+        "Tập trung vào “số” nhiều hơn là vào “chuyển đổi”"
+      ],
+      "answer": "Tập trung vào “số” nhiều hơn là vào “chuyển đổi”"
+    },
+    {
+      "number": 33,
+      "label": "Câu hỏi #88",
+      "text": "Một nhiệm vụ trả lời câu hỏi “dùng vào việc gì”, đầu ra là sáng chế, giải pháp kỹ thuật. Theo cách phân loại trong tài liệu, nhiệm vụ đó thuộc loại hình nào?",
+      "choices": [
+        "Phát triển công nghệ (triển khai thực nghiệm)",
+        "Hoàn thiện kỹ thuật, sản xuất",
+        "Nghiên cứu ứng dụng",
+        "Nghiên cứu cơ bản"
+      ],
+      "answer": "Nghiên cứu ứng dụng"
+    },
+    {
+      "number": 34,
+      "label": "Câu hỏi #6",
+      "text": "Một cơ quan đầu tư thiết bị, mua phần mềm hàng đầu nhưng không tối ưu quy trình, không xử lý khâu trung gian, không thay đổi mô hình tổ chức. Theo tài liệu, cách làm này mắc lỗi gì?",
+      "choices": [
+        "Tập trung vào “số”, bỏ qua “chuyển đổi”",
+        "Dữ liệu chưa đúng, đủ, sạch, sống",
+        "Thiếu tầng kết nối trong mô hình sáu tầng",
+        "Chưa có cơ chế nối tiếp từ nghiên cứu đến thương mại hóa"
+      ],
+      "answer": "Tập trung vào “số”, bỏ qua “chuyển đổi”"
+    },
+    {
+      "number": 35,
+      "label": "Câu hỏi #d0da3d",
+      "text": "Trong ví dụ điện học, việc giải thích hiện tượng hổ phách cọ xát hút được lông chim, sợi tóc thuộc bước nào của chuỗi năm bước?",
+      "choices": [
+        "Nghiên cứu cơ bản",
+        "Phát triển công nghệ",
+        "Hoàn thiện kỹ thuật, sản xuất",
+        "Nghiên cứu ứng dụng"
+      ],
+      "answer": "Nghiên cứu cơ bản"
+    },
+    {
+      "number": 36,
+      "label": "Câu hỏi #504907",
+      "text": "Vì sao tài liệu coi công nghệ quang khắc EUV của ASML là “công nghệ chiến lược” theo đúng nghĩa?",
+      "choices": [
+        "Vì chương trình EUV kéo dài 22 năm mới đi vào sản xuất hàng loạt",
+        "Vì đó là thiết bị không thể thiếu cho chip tiên tiến, bị kiểm soát xuất khẩu",
+        "Vì ASML đạt doanh thu, vốn hóa thị trường rất lớn sau khi thương mại hóa",
+        "Vì EUV được phát triển nhờ hợp tác giữa doanh nghiệp, viện nghiên cứu, trường đại học"
+      ],
+      "answer": "Vì đó là thiết bị không thể thiếu cho chip tiên tiến, bị kiểm soát xuất khẩu"
+    },
+    {
+      "number": 37,
+      "label": "Câu hỏi #1b9dd8",
+      "text": "Trong ví dụ dạy học mà tài liệu nêu, việc công nhận dạy và thi trực tuyến là phương thức chính thức, kéo theo thay đổi quy chế, cách đánh giá, thuộc cấp độ nào?",
+      "choices": [
+        "Số hóa quy trình nghiệp vụ",
+        "Số hóa dữ liệu bài giảng",
+        "Chuyển đổi mô hình hoạt động",
+        "Xây dựng nền tảng số dùng chung"
+      ],
+      "answer": "Chuyển đổi mô hình hoạt động"
+    },
+    {
+      "number": 38,
+      "label": "Câu hỏi #2b9123",
+      "text": "Trong ví dụ giả định Sở Tài chính tỉnh X ứng dụng trí tuệ nhân tạo đối soát chứng từ, chỉ số “thời gian xử lý giảm từ 7 xuống 3 ngày làm việc” thuộc cấp nào?",
+      "choices": [
+        "Đầu ra (sản phẩm)",
+        "Tác động (giá trị)",
+        "Kết quả (sử dụng)",
+        "Dữ liệu kiểm chứng"
+      ],
+      "answer": "Tác động (giá trị)"
+    },
+    {
+      "number": 39,
+      "label": "Câu hỏi #d4e388",
+      "text": "Bài học nào sau đây được tài liệu rút ra từ ví dụ điện học?",
+      "choices": [
+        "Ngân sách nhà nước tập trung cho hạ tầng nghiên cứu dùng chung",
+        "Không phải nghiên cứu cơ bản nào cũng tạo ra sản phẩm thương mại trực tiếp và ngay lập tức",
+        "Công nghệ trở thành “nút cổ chai” thì đồng thời là công cụ bảo đảm an ninh kinh tế",
+        "Cần khách hàng dẫn dắt ngay từ giai đoạn mẫu thử"
+      ],
+      "answer": "Không phải nghiên cứu cơ bản nào cũng tạo ra sản phẩm thương mại trực tiếp và ngay lập tức"
+    },
+    {
+      "number": 40,
+      "label": "Câu hỏi #906021",
+      "text": "Theo tài liệu, Kết luận của đồng chí Tổng Bí thư tại Hội nghị sơ kết yêu cầu gì đối với từng công nghệ chiến lược?",
+      "choices": [
+        "Rút ngắn thời gian xác lập đầu bài nghiên cứu còn 1–3 tháng",
+        "Xác định rõ mục tiêu theo các mốc 1 năm, 3 năm, 5 năm và 10 năm",
+        "Bảo đảm tự chủ 70% linh kiện cơ bản cốt lõi",
+        "Giao doanh nghiệp công nghệ chiến lược tự xác định mục tiêu, lộ trình"
+      ],
+      "answer": "Xác định rõ mục tiêu theo các mốc 1 năm, 3 năm, 5 năm và 10 năm"
+    },
+    {
+      "number": 41,
+      "label": "Câu hỏi #2cc236",
+      "text": "Với nhiệm vụ đào tạo, bồi dưỡng như chính chương trình này, tài liệu yêu cầu chuyển trọng tâm đánh giá thế nào?",
+      "choices": [
+        "Từ khả năng vận dụng thực tế sang số người học hoàn thành khóa học đúng hạn",
+        "Từ chất lượng nhiệm vụ sau đào tạo sang số lượt học",
+        "Từ số lượt học, chứng nhận sang khả năng vận dụng thực tế theo vị trí việc làm",
+        "Từ chất lượng phiếu giao nhiệm vụ sang số chứng nhận được cấp cho người học"
+      ],
+      "answer": "Từ số lượt học, chứng nhận sang khả năng vận dụng thực tế theo vị trí việc làm"
+    },
+    {
+      "number": 42,
+      "label": "Câu hỏi #0d55a3",
+      "text": "Theo tài liệu, hai nguồn gốc chủ yếu của đổi mới sáng tạo là gì?",
+      "choices": [
+        "Viện nghiên cứu và doanh nghiệp khởi nghiệp",
+        "Nghiên cứu cơ bản và nghiên cứu ứng dụng",
+        "Tri thức, công nghệ mới và mô hình mới",
+        "Quỹ đầu tư mạo hiểm và đồng tài trợ công – tư"
+      ],
+      "answer": "Tri thức, công nghệ mới và mô hình mới"
+    },
+    {
+      "number": 43,
+      "label": "Câu hỏi #feb1f7",
+      "text": "Vì sao tài liệu coi Airbnb là đổi mới sáng tạo từ mô hình kinh doanh mới?",
+      "choices": [
+        "Vì Airbnb được Nhà nước đặt hàng với vai trò khách hàng đầu tiên",
+        "Vì Airbnb kết hợp công nghệ sẵn có thành mô hình mới, không phát minh công nghệ nền tảng",
+        "Vì Airbnb là kết quả của nhiều thập kỷ nghiên cứu về học máy",
+        "Vì Airbnb phát minh công nghệ nền tảng mới về bản đồ số và thanh toán trực tuyến"
+      ],
+      "answer": "Vì Airbnb kết hợp công nghệ sẵn có thành mô hình mới, không phát minh công nghệ nền tảng"
+    },
+    {
+      "number": 44,
+      "label": "Câu hỏi #3cce7a",
+      "text": "Theo kinh nghiệm quốc tế mà tài liệu nêu, cơ cấu phân vai trong chi cho nghiên cứu và phát triển nên thế nào?",
+      "choices": [
+        "Ngân sách nhà nước là nguồn chính cho mọi loại hình, từ nghiên cứu cơ bản, hạ tầng dùng chung đến phát triển, thương mại hóa",
+        "Doanh nghiệp tập trung cho nghiên cứu cơ bản, hạ tầng dùng chung; ngân sách nhà nước là nguồn chính cho thương mại hóa",
+        "Quỹ khoa học tài trợ chủ yếu cho thương mại hóa; doanh nghiệp tài trợ hạ tầng nghiên cứu dùng chung, công nghệ chiến lược",
+        "Ngân sách nhà nước cho nghiên cứu cơ bản, hạ tầng dùng chung, công nghệ chiến lược; doanh nghiệp cho phát triển, thương mại hóa"
+      ],
+      "answer": "Ngân sách nhà nước cho nghiên cứu cơ bản, hạ tầng dùng chung, công nghệ chiến lược; doanh nghiệp cho phát triển, thương mại hóa"
+    },
+    {
+      "number": 45,
+      "label": "Câu hỏi #944901",
+      "text": "Trong chuỗi mà tài liệu mô tả, lĩnh vực nào được ví là “nguồn cung”?",
+      "choices": [
+        "Khoa học, công nghệ",
+        "Chuyển đổi số",
+        "Kinh tế số",
+        "Đổi mới sáng tạo"
+      ],
+      "answer": "Khoa học, công nghệ"
+    },
+    {
+      "number": 46,
+      "label": "Câu hỏi #730739",
+      "text": "Theo tài liệu, bốn điều kiện sản phẩm vận hành, dữ liệu kiểm chứng, người dùng thực tế, hiệu quả đo được áp dụng chủ yếu cho loại nhiệm vụ nào?",
+      "choices": [
+        "Mọi loại nhiệm vụ như nhau",
+        "Nghiên cứu cơ bản",
+        "Chương trình phát triển dài hạn",
+        "Nhiệm vụ ứng dụng, chuyển đổi số"
+      ],
+      "answer": "Nhiệm vụ ứng dụng, chuyển đổi số"
+    },
+    {
+      "number": 47,
+      "label": "Câu hỏi #a4f2de",
+      "text": "Theo Nghị quyết 57, phải bố trí ít nhất bao nhiêu phần trăm ngân sách nhà nước chi sự nghiệp khoa học cho nghiên cứu công nghệ chiến lược?",
+      "choices": [
+        "Ít nhất 15%",
+        "Ít nhất 2%",
+        "Ít nhất 41%",
+        "Ít nhất 60%"
+      ],
+      "answer": "Ít nhất 15%"
+    },
+    {
+      "number": 48,
+      "label": "Câu hỏi #bcb735",
+      "text": "Trong ví dụ điện học, việc hoàn thiện chuỗi cung ứng linh kiện, dây chuyền sản xuất bóng đèn quy mô lớn thuộc bước nào của chuỗi năm bước?",
+      "choices": [
+        "Hoàn thiện kỹ thuật, sản xuất",
+        "Nghiên cứu ứng dụng",
+        "Phát triển công nghệ",
+        "Nghiên cứu cơ bản"
+      ],
+      "answer": "Hoàn thiện kỹ thuật, sản xuất"
+    },
+    {
+      "number": 49,
+      "label": "Câu hỏi #525306",
+      "text": "Khi đánh giá, tài liệu yêu cầu phân biệt những mốc nào?",
+      "choices": [
+        "Đầu ra (sản phẩm); kết quả (sử dụng); tác động (giá trị) của cả chương trình đã giao",
+        "Số hóa dữ liệu; số hóa quy trình; chuyển đổi mô hình hoạt động của đơn vị",
+        "Hoàn thành nhiệm vụ thành phần; nghiệm thu nhiệm vụ, đề tài; đạt tác động của chương trình",
+        "Mốc 1 năm; mốc 3 năm; mốc 5 năm; mốc 10 năm"
+      ],
+      "answer": "Hoàn thành nhiệm vụ thành phần; nghiệm thu nhiệm vụ, đề tài; đạt tác động của chương trình"
+    },
+    {
+      "number": 50,
+      "label": "Câu hỏi #e4b76",
+      "text": "Theo tài liệu, một ý tưởng hay một sáng chế chưa được đưa đến người dùng thì được xếp thế nào?",
+      "choices": [
+        "Chưa phải là đổi mới sáng tạo",
+        "Là đổi mới sáng tạo nếu diễn ra trong khu vực công",
+        "Là đổi mới sáng tạo nếu khác biệt đáng kể so với trước",
+        "Là đổi mới sáng tạo nếu bắt nguồn từ nghiên cứu"
+      ],
+      "answer": "Chưa phải là đổi mới sáng tạo"
+    },
+    {
+      "number": 51,
+      "label": "Câu hỏi #5de5",
+      "text": "Theo kinh nghiệm quốc tế mà tài liệu nêu, danh mục công nghệ chiến lược chỉ phát huy tác dụng khi nào?",
+      "choices": [
+        "Khi được bố trí tối thiểu 15% ngân sách chi sự nghiệp khoa học",
+        "Khi chuyển thành nền tảng số dùng chung bắt buộc",
+        "Khi có hiệu lực thay thế danh mục cũ",
+        "Khi gắn với chủ thể thực hiện và mục tiêu định lượng"
+      ],
+      "answer": "Khi gắn với chủ thể thực hiện và mục tiêu định lượng"
+    },
+    {
+      "number": 52,
+      "label": "Câu hỏi #bc3",
+      "text": "Bài học nào sau đây thuộc bài học “Kỳ tích sông Hàn” của Hàn Quốc mà tài liệu nêu?",
+      "choices": [
+        "Kết hợp công nghệ sẵn có thành mô hình kinh doanh mới",
+        "Thiết kế lại quy trình để người dân chỉ nộp hồ sơ một lần",
+        "Kiên trì 22 năm từ khởi động đến sản xuất hàng loạt",
+        "Phát triển tổ chức đào tạo, nghiên cứu tinh hoa như KIST, KAIST"
+      ],
+      "answer": "Phát triển tổ chức đào tạo, nghiên cứu tinh hoa như KIST, KAIST"
+    },
+    {
+      "number": 53,
+      "label": "Câu hỏi #4a",
+      "text": "Điểm nghẽn “nền tảng thiếu ổn định, khó tích hợp” mà tài liệu nêu thuộc tầng nào?",
+      "choices": [
+        "Thiết bị",
+        "Kết nối",
+        "Dữ liệu",
+        "Ứng dụng"
+      ],
+      "answer": "Ứng dụng"
+    },
+    {
+      "number": 54,
+      "label": "Câu hỏi #f",
+      "text": "Trong ví dụ dạy học ở trường đại học mà tài liệu nêu, việc làm bài giảng dạng slide thuộc cấp độ nào?",
+      "choices": [
+        "Chuyển đổi mô hình hoạt động",
+        "Xây dựng nền tảng số",
+        "Số hóa dữ liệu",
+        "Số hóa quy trình"
+      ],
+      "answer": "Số hóa dữ liệu"
+    },
+    {
+      "number": 55,
+      "label": "Câu hỏi #a6e6b5",
+      "text": "Tài liệu xếp truy xuất nguồn gốc nông sản vào ví dụ của lĩnh vực nào, và thước đo tiêu biểu tương ứng là gì?",
+      "choices": [
+        "Đổi mới sáng tạo; thời gian, chi phí được cắt giảm, tỷ lệ tái sử dụng dữ liệu",
+        "Khoa học, công nghệ; chất lượng tri thức, mức độ làm chủ, chuyển giao",
+        "Đổi mới sáng tạo; tỷ lệ doanh nghiệp có đổi mới sáng tạo, doanh thu từ sản phẩm mới",
+        "Chuyển đổi số; thời gian, chi phí được cắt giảm, mức độ hài lòng"
+      ],
+      "answer": "Đổi mới sáng tạo; tỷ lệ doanh nghiệp có đổi mới sáng tạo, doanh thu từ sản phẩm mới"
+    },
+    {
+      "number": 56,
+      "label": "Câu hỏi #2f9805",
+      "text": "Theo Nghị quyết 57, vai trò của các chủ thể trong hệ sinh thái đổi mới sáng tạo được xác định thế nào?",
+      "choices": [
+        "Nhà nước là trung tâm, doanh nghiệp là nhân tố then chốt, nhà khoa học giữ vai trò dẫn dắt",
+        "Nhà khoa học là trung tâm, Nhà nước là nhân tố then chốt, doanh nghiệp giữ vai trò dẫn dắt",
+        "Doanh nghiệp là trung tâm, Nhà nước là nhân tố then chốt, nhà khoa học giữ vai trò dẫn dắt",
+        "Người dân và doanh nghiệp là trung tâm, nhà khoa học là nhân tố then chốt, Nhà nước giữ vai trò dẫn dắt"
+      ],
+      "answer": "Người dân và doanh nghiệp là trung tâm, nhà khoa học là nhân tố then chốt, Nhà nước giữ vai trò dẫn dắt"
+    },
+    {
+      "number": 57,
+      "label": "Câu hỏi #0f021b",
+      "text": "Sơ đồ minh họa đường đi từ nghiên cứu đến thị trường, với 12 nội dung cần triển khai, gồm những khối nào?",
+      "choices": [
+        "Số hóa dữ liệu; Số hóa quy trình; Chuyển đổi mô hình; Thể chế",
+        "Nghiên cứu cơ bản; Nghiên cứu ứng dụng; Phát triển công nghệ; Thương mại hóa",
+        "Nghiên cứu; Phát triển; Đổi mới sáng tạo; Chuyển đổi số quốc gia và thị trường",
+        "Thiết bị; Kết nối; Dữ liệu; Ứng dụng"
+      ],
+      "answer": "Nghiên cứu; Phát triển; Đổi mới sáng tạo; Chuyển đổi số quốc gia và thị trường"
+    },
+    {
+      "number": 58,
+      "label": "Câu hỏi #8d7a68",
+      "text": "Một kết quả nghiên cứu đã nghiệm thu nhưng dừng ở nguyên mẫu, chưa có cơ chế nối tiếp đến thử nghiệm, kiểm định, sản xuất. Theo tài liệu, công cụ nào giúp bắc cầu qua “thung lũng chết”?",
+      "choices": [
+        "Tài trợ phát triển cho giai đoạn nghiên cứu ứng dụng trước nguyên mẫu",
+        "Tài trợ nghiên cứu cho một đề tài nghiên cứu cơ bản tiếp theo của nhóm",
+        "Niêm yết, mua bán – sáp nhập khi doanh số của sản phẩm tăng trưởng",
+        "Cơ chế thử nghiệm có kiểm soát và cơ chế Nhà nước là khách hàng đầu tiên"
+      ],
+      "answer": "Cơ chế thử nghiệm có kiểm soát và cơ chế Nhà nước là khách hàng đầu tiên"
+    },
+    {
+      "number": 59,
+      "label": "Câu hỏi #f6563e",
+      "text": "Theo tài liệu, việc tồn tại nhiều danh mục ưu tiên dẫn đến nguy cơ gì?",
+      "choices": [
+        "Dữ liệu chưa đúng, đủ, sạch, sống",
+        "Đầu tư dàn trải",
+        "Kết quả nghiên cứu rơi vào “thung lũng chết”",
+        "Thiếu nguồn cung tri thức, công nghệ"
+      ],
+      "answer": "Đầu tư dàn trải"
+    },
+    {
+      "number": 60,
+      "label": "Câu hỏi #d5e9ab",
+      "text": "Trong ví dụ nền tảng sổ sức khỏe điện tử của tỉnh, vì sao đề nghị ưu đãi theo diện công nghệ chiến lược không được chấp nhận?",
+      "choices": [
+        "Vì nền tảng đã có trong danh mục dùng chung quốc gia, không phải sản phẩm công nghệ chiến lược",
+        "Vì dữ liệu lớn không thuộc danh mục công nghệ chiến lược của quốc gia",
+        "Vì tỉnh chưa bố trí phần ngân sách khoa học dành cho nghiên cứu công nghệ chiến lược",
+        "Vì tỉnh chưa xác định mục tiêu của nền tảng theo các mốc 1, 3, 5, 10 năm"
+      ],
+      "answer": "Vì nền tảng đã có trong danh mục dùng chung quốc gia, không phải sản phẩm công nghệ chiến lược"
+    },
+    {
+      "number": 61,
+      "label": "Câu hỏi #767f8e",
+      "text": "Theo bảng phân biệt các danh mục trong tài liệu, danh mục công nghệ chiến lược có ý nghĩa chính sách chủ yếu nào?",
+      "choices": [
+        "Bắt buộc dùng chung trong các cơ quan thuộc hệ thống chính trị; hạn chế đầu tư trùng lặp",
+        "Căn cứ đặt hàng, ưu đãi đầu tư đặc biệt; gắn với doanh nghiệp công nghệ chiến lược",
+        "Tổ chức thực hiện theo bài toán: cơ quan chủ trì, sản phẩm, đơn vị tiếp nhận",
+        "Ưu tiên nghiên cứu, làm chủ công nghệ; căn cứ bố trí tối thiểu 15% ngân sách chi sự nghiệp khoa học"
+      ],
+      "answer": "Ưu tiên nghiên cứu, làm chủ công nghệ; căn cứ bố trí tối thiểu 15% ngân sách chi sự nghiệp khoa học"
+    },
+    {
+      "number": 62,
+      "label": "Câu hỏi #8d3e9f",
+      "text": "Theo Kết luận của đồng chí Tổng Bí thư mà tài liệu dẫn, kết quả thực hiện Nghị quyết 57 phải được thể hiện bằng gì?",
+      "choices": [
+        "Công nghệ được làm chủ, dữ liệu kết nối, thủ tục cắt giảm, năng suất nâng cao, lợi ích cho người dân",
+        "Số đề tài được phê duyệt, số kinh phí được giải ngân đúng tiến độ, số báo cáo được nộp đúng hạn",
+        "Số văn bản được ban hành, số hội nghị được tổ chức, số lượt tuyên truyền, số tài liệu được phát hành",
+        "Số lượt cán bộ được bồi dưỡng, số chứng nhận được cấp cho học viên, số lớp học được mở trong năm"
+      ],
+      "answer": "Công nghệ được làm chủ, dữ liệu kết nối, thủ tục cắt giảm, năng suất nâng cao, lợi ích cho người dân"
+    },
+    {
+      "number": 63,
+      "label": "Câu hỏi #4e3d10",
+      "text": "Danh mục nào là căn cứ đặt hàng, ưu đãi đầu tư đặc biệt và gắn với doanh nghiệp công nghệ chiến lược?",
+      "choices": [
+        "Công nghệ chiến lược",
+        "Sản phẩm, dịch vụ công nghệ số trọng điểm",
+        "Công nghệ cao được ưu tiên",
+        "Sản phẩm công nghệ chiến lược"
+      ],
+      "answer": "Sản phẩm công nghệ chiến lược"
+    },
+    {
+      "number": 64,
+      "label": "Câu hỏi #7a47b4",
+      "text": "Nghị quyết 57 đặt mục tiêu kinh phí chi cho nghiên cứu và phát triển như thế nào?",
+      "choices": [
+        "Đạt 2% GDP, trong đó kinh phí từ xã hội chiếm hơn 60%",
+        "Đạt 15% GDP, trong đó ngân sách nhà nước chiếm hơn 60%",
+        "Đạt 15% GDP, trong đó kinh phí từ xã hội chiếm hơn 60%",
+        "Đạt 2% GDP, trong đó ngân sách nhà nước chiếm hơn 60%"
+      ],
+      "answer": "Đạt 2% GDP, trong đó kinh phí từ xã hội chiếm hơn 60%"
+    },
+    {
+      "number": 65,
+      "label": "Câu hỏi #b9edd6",
+      "text": "Một nhiệm vụ nhằm thay đổi phương thức cung cấp dịch vụ dựa trên dữ liệu và công nghệ số. Theo bảng so sánh trong tài liệu, nên dùng thước đo tiêu biểu nào?",
+      "choices": [
+        "Chất lượng tri thức mới, mức độ làm chủ công nghệ, khả năng chuyển giao",
+        "Thời gian, chi phí được cắt giảm; tỷ lệ tái sử dụng dữ liệu; mức độ hài lòng",
+        "Số công bố khoa học, sáng chế, mẫu thử được tạo ra trong năm",
+        "Tỷ lệ doanh nghiệp có đổi mới sáng tạo, doanh thu từ sản phẩm mới"
+      ],
+      "answer": "Thời gian, chi phí được cắt giảm; tỷ lệ tái sử dụng dữ liệu; mức độ hài lòng"
+    },
+    {
+      "number": 66,
+      "label": "Câu hỏi #3e6ac9",
+      "text": "Bài học tài liệu rút ra từ câu chuyện Airbnb là gì?",
+      "choices": [
+        "Phát triển tổ chức đào tạo, nghiên cứu tinh hoa",
+        "Hỗ trợ đúng loại cho đúng giai đoạn phát triển của dự án",
+        "Kiên trì và chấp nhận độ trễ trong nghiên cứu",
+        "Đổi mới sáng tạo không đồng nghĩa với nghiên cứu khoa học"
+      ],
+      "answer": "Đổi mới sáng tạo không đồng nghĩa với nghiên cứu khoa học"
+    },
+    {
+      "number": 67,
+      "label": "Câu hỏi #538f24",
+      "text": "Theo bảng so sánh ba lĩnh vực trong tài liệu, bản chất của khoa học, công nghệ là gì?",
+      "choices": [
+        "Đưa ý tưởng, tri thức, công nghệ vào sử dụng để tạo giá trị",
+        "Kết nối cung – cầu công nghệ thực chất",
+        "Thay đổi phương thức hoạt động, quản trị, cung cấp dịch vụ dựa trên dữ liệu và công nghệ số",
+        "Tạo ra tri thức mới, công nghệ mới; làm chủ công nghệ"
+      ],
+      "answer": "Tạo ra tri thức mới, công nghệ mới; làm chủ công nghệ"
+    },
+    {
+      "number": 68,
+      "label": "Câu hỏi #da92b8",
+      "text": "Trong ví dụ giả định Ủy ban nhân dân tỉnh X ban hành quy định không yêu cầu nộp lại giấy tờ, chi tiết “Quyết định của Ủy ban nhân dân tỉnh, có hiệu lực từ 01/3” thuộc cấp nào?",
+      "choices": [
+        "Kết quả (sử dụng)",
+        "Đầu ra (sản phẩm)",
+        "Sản phẩm vận hành",
+        "Tác động (giá trị)"
+      ],
+      "answer": "Đầu ra (sản phẩm)"
+    },
+    {
+      "number": 69,
+      "label": "Câu hỏi #f22d58",
+      "text": "Theo bảng so sánh ba lĩnh vực trong tài liệu, đầu ra chính của chuyển đổi số là gì?",
+      "choices": [
+        "Công bố khoa học (bài báo, bài trình bày…), sáng chế, mẫu thử, công nghệ",
+        "Quy trình được tái cấu trúc, dữ liệu được tái sử dụng, dịch vụ số được sử dụng",
+        "Sản phẩm, dịch vụ, quy trình, mô hình kinh doanh mới được áp dụng",
+        "Chất lượng tri thức, mức độ làm chủ, chuyển giao"
+      ],
+      "answer": "Quy trình được tái cấu trúc, dữ liệu được tái sử dụng, dịch vụ số được sử dụng"
+    },
+    {
+      "number": 70,
+      "label": "Câu hỏi #43298",
+      "text": "Theo Kết luận của đồng chí Tổng Bí thư mà tài liệu dẫn, nhiệm vụ thực hiện Nghị quyết 57 chỉ được coi là hoàn thành khi có đủ những điều kiện nào?",
+      "choices": [
+        "Văn bản được ban hành, hệ thống được đưa vào sử dụng, thủ tục được hoàn thành, báo cáo đúng hạn",
+        "Sản phẩm vận hành, dữ liệu kiểm chứng, người dùng thực tế, hiệu quả đo đếm được",
+        "Đầu ra, kết quả, tác động, khả năng nhân rộng",
+        "Sản phẩm vận hành, văn bản hướng dẫn, kinh phí giải ngân hết, báo cáo đúng hạn"
+      ],
+      "answer": "Sản phẩm vận hành, dữ liệu kiểm chứng, người dùng thực tế, hiệu quả đo đếm được"
+    },
+    {
+      "number": 71,
+      "label": "Câu hỏi #59d7",
+      "text": "Từ ví dụ điện học, tài liệu rút ra hệ quả quản lý nào đối với nghiên cứu cơ bản?",
+      "choices": [
+        "Đánh giá bằng số người dùng thực tế",
+        "Đánh giá bằng doanh thu trong ngắn hạn",
+        "Đánh giá bằng tri thức mới và chất lượng khoa học",
+        "Đánh giá bằng số sản phẩm đã đưa ra thị trường"
+      ],
+      "answer": "Đánh giá bằng tri thức mới và chất lượng khoa học"
+    },
+    {
+      "number": 72,
+      "label": "Câu hỏi #2f5",
+      "text": "Theo tài liệu, Cơ quan Thường trực Ban Chỉ đạo được giao kiểm đếm kết quả theo hướng nào?",
+      "choices": [
+        "Theo số kinh phí đã giải ngân trong năm của từng bộ, ngành",
+        "Theo tiến độ hành chính và số văn bản được ban hành trong kỳ",
+        "Theo sản phẩm và tác động, không chỉ theo tiến độ hành chính",
+        "Theo số đề tài, nhiệm vụ được nghiệm thu"
+      ],
+      "answer": "Theo sản phẩm và tác động, không chỉ theo tiến độ hành chính"
+    },
+    {
+      "number": 73,
+      "label": "Câu hỏi #8d",
+      "text": "Định nghĩa công nghệ chiến lược theo Luật Công nghệ cao năm 2025 nhấn mạnh những yếu tố nào?",
+      "choices": [
+        "Thiết bị; kết nối; dữ liệu; ứng dụng; hành lang pháp lý; nhân lực",
+        "Bản chất; đầu ra chính; chủ thể nòng cốt; mức rủi ro",
+        "Đột phá, lan tỏa; Nhà nước tập trung đầu tư; mục tiêu tự chủ, cạnh tranh, an ninh",
+        "Tính mới; tính sáng tạo; tính bất định; tính hệ thống; khả năng chuyển giao hoặc tái lập"
+      ],
+      "answer": "Đột phá, lan tỏa; Nhà nước tập trung đầu tư; mục tiêu tự chủ, cạnh tranh, an ninh"
+    },
+    {
+      "number": 74,
+      "label": "Câu hỏi #4",
+      "text": "Ví dụ nào trong tài liệu minh họa đổi mới sáng tạo đến từ tri thức, công nghệ mới, chủ yếu nhờ nghiên cứu?",
+      "choices": [
+        "Hợp tác xã cải tiến sơ chế, bảo quản để giảm hao hụt",
+        "Bộ phận một cửa thiết kế lại quy trình để người dân chỉ nộp hồ sơ một lần",
+        "Mô hình ngôn ngữ lớn được chuyển hóa thành trợ lý ảo",
+        "Airbnb kết hợp công nghệ sẵn có thành mô hình cho thuê chỗ ở"
+      ],
+      "answer": "Mô hình ngôn ngữ lớn được chuyển hóa thành trợ lý ảo"
+    },
+    {
+      "number": 75,
+      "label": "Câu hỏi #89c748",
+      "text": "Theo tài liệu, vì sao phải bảo đảm đồng bộ sáu tầng của chuyển đổi số?",
+      "choices": [
+        "Vì tầng thiết bị quyết định toàn bộ hiệu quả",
+        "Vì chỉ cần đủ dữ liệu, các tầng còn lại sẽ tự vận hành và phát huy hiệu quả",
+        "Vì thiếu bất kỳ tầng nào, các tầng còn lại không phát huy được hiệu quả",
+        "Vì hành lang pháp lý chỉ cần khi đã có ứng dụng"
+      ],
+      "answer": "Vì thiếu bất kỳ tầng nào, các tầng còn lại không phát huy được hiệu quả"
+    },
+    {
+      "number": 76,
+      "label": "Câu hỏi #57ce80",
+      "text": "Trong ví dụ giả định Sở Tài chính tỉnh X ứng dụng trí tuệ nhân tạo đối soát chứng từ, chỉ số “90% hồ sơ được AI đối soát sơ bộ trước khi cán bộ duyệt” thuộc cấp nào?",
+      "choices": [
+        "Đầu ra (sản phẩm)",
+        "Dữ liệu kiểm chứng",
+        "Kết quả (sử dụng)",
+        "Tác động (giá trị)"
+      ],
+      "answer": "Kết quả (sử dụng)"
+    },
+    {
+      "number": 77,
+      "label": "Câu hỏi #ab0867",
+      "text": "Theo Luật Chuyển đổi số, xã hội số là gì?",
+      "choices": [
+        "Hoạt động kinh tế dựa trên dữ liệu số, hạ tầng số, hệ thống số, nền tảng số và mô hình vận hành số",
+        "Hệ thống thông tin tạo môi trường số cho phép các bên giao dịch hoặc cung cấp, sử dụng sản phẩm, dịch vụ",
+        "Trạng thái xã hội trong đó cá nhân, tổ chức chủ yếu hoạt động, tương tác trên môi trường số",
+        "Không gian hoạt động, tương tác, giao dịch hình thành qua hạ tầng số, hệ thống số, nền tảng số và dữ liệu số"
+      ],
+      "answer": "Trạng thái xã hội trong đó cá nhân, tổ chức chủ yếu hoạt động, tương tác trên môi trường số"
+    },
+    {
+      "number": 78,
+      "label": "Câu hỏi #aaed69",
+      "text": "Với nhiệm vụ nghiên cứu cơ bản như đề tài vật liệu mới trong tài liệu, chỉ số nào phù hợp ở cấp đầu ra?",
+      "choices": [
+        "Công bố có chất lượng; dữ liệu, phương pháp có thể kiểm chứng",
+        "Doanh thu từ sản phẩm mới đưa ra thị trường trong năm đầu",
+        "Số người dùng, khách hàng sử dụng kết quả nghiên cứu thường xuyên",
+        "Tỷ lệ tái sử dụng dữ liệu giữa các cơ quan, đơn vị liên quan"
+      ],
+      "answer": "Công bố có chất lượng; dữ liệu, phương pháp có thể kiểm chứng"
+    }
+  ]
+}

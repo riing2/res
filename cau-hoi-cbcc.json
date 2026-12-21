@@ -1,0 +1,384 @@
+{
+  "course": "/courses/course-v1:BanTCTW+NQ57-P1+2026-1/",
+  "questionCount": 19,
+  "lessons": [
+    {
+      "title": "1.1. Khoa học, công nghệ và nghiên cứu, phát triển",
+      "videos": [
+        {
+          "title": "Video phần 1",
+          "seconds": 286,
+          "timestamp": "04:46",
+          "questions": [
+            {
+              "text": "Đoạn video vừa xem khái quát mối quan hệ giữa nghiên cứu và khoa học bằng câu nào?",
+              "choices": [
+                "Nghiên cứu là hành trình, khoa học là các dấu mốc thành tựu đạt được trên hành trình đó.",
+                "Từ tri thức cơ bản đến sản phẩm có thể mất nhiều thập kỷ.",
+                "Doanh nghiệp là nguồn chi chủ yếu, Nhà nước là “bà đỡ” của nghiên cứu cơ bản.",
+                "Khách hàng đầu tiên là điều kiện để công nghệ được hoàn thiện."
+              ],
+              "answer": "Nghiên cứu là hành trình, khoa học là các dấu mốc thành tựu đạt được trên hành trình đó."
+            }
+          ]
+        },
+        {
+          "title": "Video phần 2",
+          "seconds": 293,
+          "timestamp": "04:53",
+          "questions": [
+            {
+              "text": "Theo đoạn video vừa xem, ASML đã làm gì trong cuộc khủng hoảng tài chính toàn cầu năm 2008?",
+              "choices": [
+                "Đưa EUV vào sản xuất chip hàng loạt",
+                "Giao hai thiết bị trình diễn cho imec và SUNY",
+                "Vẫn tiếp tục đầu tư cho chương trình EUV",
+                "Giao hệ thống tiền sản xuất đầu tiên cho Samsung"
+              ],
+              "answer": "Vẫn tiếp tục đầu tư cho chương trình EUV"
+            }
+          ]
+        },
+        {
+          "title": "Video phần 3",
+          "seconds": 179,
+          "timestamp": "02:59",
+          "questions": [
+            {
+              "text": "Theo đoạn video vừa xem, ở các nền kinh tế phát triển, Nhà nước giữ vai trò gì đối với nghiên cứu cơ bản?",
+              "choices": [
+                "Là nguồn chính cho nghiên cứu phát triển và thương mại hóa",
+                "Là chủ thể chính của phát triển công nghệ",
+                "Là nguồn chi chủ yếu cho nghiên cứu và phát triển",
+                "Là “bà đỡ” của nghiên cứu cơ bản"
+              ],
+              "answer": "Là “bà đỡ” của nghiên cứu cơ bản"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "1.2. Đổi mới sáng tạo và hệ sinh thái đổi mới sáng tạo",
+      "videos": [
+        {
+          "title": "Video",
+          "seconds": 395,
+          "timestamp": "06:35",
+          "questions": [
+            {
+              "text": "Theo đoạn video vừa xem, điều kiện bắt buộc để một sản phẩm, quy trình hay mô hình mới được coi là đổi mới sáng tạo là gì?",
+              "choices": [
+                "Đã được đưa đến người dùng, vào sử dụng",
+                "Do doanh nghiệp công nghệ thực hiện",
+                "Bắt nguồn từ một kết quả nghiên cứu khoa học",
+                "Được nhà đầu tư “thiên thần” tài trợ"
+              ],
+              "answer": "Đã được đưa đến người dùng, vào sử dụng"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "1.3. Chuyển đổi số và các khái niệm liên quan",
+      "videos": [
+        {
+          "title": "Video",
+          "seconds": 359,
+          "timestamp": "05:59",
+          "questions": [
+            {
+              "text": "Theo đoạn video vừa xem, bước quyết định của chuyển đổi số thường nằm ở đâu?",
+              "choices": [
+                "Ở việc mua thiết bị, phần mềm hàng đầu",
+                "Ở tầng kết nối 4G/5G, Wi-Fi",
+                "Ở quyết định thể chế",
+                "Ở việc số hóa dữ liệu từ dạng giấy"
+              ],
+              "answer": "Ở quyết định thể chế"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "1.4. Phân biệt và mối quan hệ giữa ba lĩnh vực",
+      "videos": [
+        {
+          "title": "Video",
+          "seconds": 317,
+          "timestamp": "05:17",
+          "questions": [
+            {
+              "text": "Trong 12 nội dung triển khai vừa xem, nội dung “phương pháp xác định tỷ lệ nội địa hóa” nhằm tránh điều gì?",
+              "choices": [
+                "Rủi ro cho đơn vị triển khai khi định giá tài sản sở hữu trí tuệ",
+                "Thời gian thẩm định sở hữu trí tuệ kéo dài",
+                "Hàng không đáp ứng tiêu chí xuất xứ, hàm lượng giá trị trong nước",
+                "Kết nối cung – cầu không thực chất"
+              ],
+              "answer": "Hàng không đáp ứng tiêu chí xuất xứ, hàm lượng giá trị trong nước"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "1.5. Công nghệ chiến lược và các danh mục ưu tiên",
+      "videos": [
+        {
+          "title": "Video",
+          "seconds": 373,
+          "timestamp": "06:13",
+          "questions": [
+            {
+              "text": "Nhóm nào sau đây có trong 10 nhóm công nghệ chiến lược quốc gia vừa được giới thiệu?",
+              "choices": [
+                "Dạy và thi trực tuyến ở trường đại học",
+                "Truy xuất nguồn gốc nông sản, chỉ dẫn địa lý",
+                "Thương mại điện tử và thanh toán trực tuyến",
+                "Đường sắt tốc độ cao và đường sắt đô thị"
+              ],
+              "answer": "Đường sắt tốc độ cao và đường sắt đô thị"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "1.6. Tiêu chí đánh giá kết quả",
+      "videos": [
+        {
+          "title": "Video phần 1",
+          "seconds": 318,
+          "timestamp": "05:18",
+          "questions": [
+            {
+              "text": "Trong ví dụ giả định ứng dụng trí tuệ nhân tạo đối soát hồ sơ thanh toán, quyết toán vừa xem, chi tiết nào minh họa điều kiện “người dùng thực tế”?",
+              "choices": [
+                "Mô hình AI chạy hằng ngày",
+                "Cán bộ thẩm định dùng cho 90% hồ sơ",
+                "Thời gian xử lý giảm từ 7 xuống 3 ngày",
+                "Nhật ký đối soát khoảng 4.000 hồ sơ mỗi năm"
+              ],
+              "answer": "Cán bộ thẩm định dùng cho 90% hồ sơ"
+            }
+          ]
+        },
+        {
+          "title": "Video phần 2",
+          "seconds": 306,
+          "timestamp": "05:06",
+          "questions": [
+            {
+              "text": "Trong ví dụ giả định hợp tác xã X cải tiến sơ chế, bảo quản rau quả vừa xem, chỉ số nào thuộc cấp tác động?",
+              "choices": [
+                "Thêm 2 chuỗi siêu thị ký hợp đồng mua",
+                "120 hộ thành viên áp dụng",
+                "Quy trình mới áp dụng từ vụ thu hoạch tháng 5",
+                "Tỷ lệ hao hụt giảm từ 20% xuống 8%"
+              ],
+              "answer": "Tỷ lệ hao hụt giảm từ 20% xuống 8%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "2.0. Tổng quan 28 vấn đề và cách tự kiểm tra",
+      "videos": [
+        {
+          "title": "Video",
+          "seconds": 265,
+          "timestamp": "04:25",
+          "questions": [
+            {
+              "text": "Theo bảng tổng quan vừa xem, Nhóm B gồm bao nhiêu vấn đề và về nội dung gì?",
+              "choices": [
+                "6 vấn đề, về tổ chức thực hiện và đánh giá kết quả",
+                "7 vấn đề, về cách hiểu mục tiêu, chỉ tiêu",
+                "4 vấn đề, về phân vai, nguồn lực và hợp tác",
+                "5 vấn đề, về khái niệm"
+              ],
+              "answer": "7 vấn đề, về cách hiểu mục tiêu, chỉ tiêu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "3.1. Quan điểm chỉ đạo của Nghị quyết 57",
+      "videos": [
+        {
+          "title": "Video phần 1",
+          "seconds": 297,
+          "timestamp": "04:57",
+          "questions": [
+            {
+              "text": "Theo đoạn video vừa xem, điểm chung của Hàn Quốc, Đài Loan (Trung Quốc) và Trung Quốc là gì?",
+              "choices": [
+                "Tăng trưởng dựa chủ yếu vào khu vực có vốn đầu tư nước ngoài",
+                "Tự cung tự cấp mọi công nghệ",
+                "Xây dựng hạ tầng số dùng chung trước",
+                "Đầu tư mạnh và bền bỉ cho nghiên cứu và phát triển"
+              ],
+              "answer": "Đầu tư mạnh và bền bỉ cho nghiên cứu và phát triển"
+            }
+          ]
+        },
+        {
+          "title": "Video phần 2",
+          "seconds": 242,
+          "timestamp": "04:02",
+          "questions": [
+            {
+              "text": "Từ các trường hợp Estonia, Singapore, Ấn Độ, Đan Mạch, đoạn video vừa xem rút ra điểm chung nào?",
+              "choices": [
+                "Hạ tầng số dùng chung đi trước, pháp lý đủ mạnh, đo được lợi ích",
+                "Đầu tư mạnh và bền bỉ cho nghiên cứu và phát triển",
+                "Nhà nước đi trước rồi lùi dần để doanh nghiệp dẫn dắt",
+                "Làm chủ những “mắt xích” quyết định giá trị của chuỗi"
+              ],
+              "answer": "Hạ tầng số dùng chung đi trước, pháp lý đủ mạnh, đo được lợi ích"
+            }
+          ]
+        },
+        {
+          "title": "Video phần 3",
+          "seconds": 245,
+          "timestamp": "04:05",
+          "questions": [
+            {
+              "text": "Theo đoạn video vừa xem, Quan điểm 3 trả lời câu hỏi nào?",
+              "choices": [
+                "“Làm gì trước?”",
+                "“Dùng vào việc gì?”",
+                "“Ai làm?”",
+                "“Làm ra cái gì, làm bằng cách nào?”"
+              ],
+              "answer": "“Làm gì trước?”"
+            }
+          ]
+        },
+        {
+          "title": "Video phần 4",
+          "seconds": 270,
+          "timestamp": "04:30",
+          "questions": [
+            {
+              "text": "Theo đoạn video vừa xem, vì sao chuyển đổi số càng sâu thì càng phải coi trọng an ninh mạng?",
+              "choices": [
+                "Vì “bề mặt tấn công” càng rộng",
+                "Vì tỷ lệ nội địa hóa giảm",
+                "Vì dữ liệu bị tiêu hao khi sử dụng",
+                "Vì chi phí đầu tư hạ tầng càng lớn"
+              ],
+              "answer": "Vì “bề mặt tấn công” càng rộng"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "3.2. Mục tiêu đến năm 2030, tầm nhìn đến năm 2045",
+      "videos": [
+        {
+          "title": "Video",
+          "seconds": 390,
+          "timestamp": "06:30",
+          "questions": [
+            {
+              "text": "Theo đoạn video vừa xem, trong quan hệ nhân quả giữa các mục tiêu, TFP và kinh tế số thuộc nhóm nào?",
+              "choices": [
+                "Đầu ra",
+                "Tác động",
+                "Đầu vào",
+                "Điều kiện nền tảng"
+              ],
+              "answer": "Tác động"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "4.1. Triển khai Nghị quyết 57 và mục tiêu tăng trưởng 2 con số",
+      "videos": [
+        {
+          "title": "Video phần 1",
+          "seconds": 255,
+          "timestamp": "04:15",
+          "questions": [
+            {
+              "text": "Theo thang mức độ sẵn sàng công nghệ (TRL) vừa xem, doanh nghiệp thường tiếp nhận kết quả nghiên cứu từ mức nào?",
+              "choices": [
+                "TRL 3–4",
+                "TRL 7–8",
+                "TRL 1–2",
+                "TRL 5–6"
+              ],
+              "answer": "TRL 7–8"
+            }
+          ]
+        },
+        {
+          "title": "Video phần 2",
+          "seconds": 249,
+          "timestamp": "04:09",
+          "questions": [
+            {
+              "text": "Trong ví dụ ngành tăng trưởng mới vừa xem, cách tiếp cận truyền thống đối với di sản đi theo chuỗi nào?",
+              "choices": [
+                "Di sản – tham quan – bán vé – du lịch",
+                "Nghiên cứu – phát triển – đổi mới sáng tạo – thị trường",
+                "Mục tiêu – lợi thế – ma trận – vai trò",
+                "Tài sản sở hữu trí tuệ văn hóa – nội dung số – trải nghiệm nhập vai – cấp phép khai thác quyền"
+              ],
+              "answer": "Di sản – tham quan – bán vé – du lịch"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "4.5. Sử dụng trí tuệ nhân tạo có trách nhiệm",
+      "videos": [
+        {
+          "title": "Video phần 1",
+          "seconds": 296,
+          "timestamp": "04:56",
+          "questions": [
+            {
+              "text": "Theo đoạn video vừa xem, tầng hạ tầng AI nào là “AI đám mây quốc tế theo hợp đồng do cơ quan ký, có cam kết không dùng dữ liệu để huấn luyện”?",
+              "choices": [
+                "T2",
+                "T1",
+                "T1+",
+                "T3"
+              ],
+              "answer": "T1+"
+            }
+          ]
+        },
+        {
+          "title": "Video phần 2",
+          "seconds": 211,
+          "timestamp": "03:31",
+          "questions": [
+            {
+              "text": "Theo bảng việc của từng cấp vừa xem, xã, phường cần làm gì khi sử dụng AI?",
+              "choices": [
+                "Phát triển mô hình ngôn ngữ lớn tiếng Việt, trợ lý ảo, AI chuyên ngành",
+                "Ban hành hướng dẫn sử dụng AI của ngành, phân loại dữ liệu chuyên ngành",
+                "Ban hành quy chế sử dụng AI; xây dựng lớp quản trị AI dùng chung",
+                "Dùng AI qua nền tảng của tỉnh, trung ương; không đưa hồ sơ người dân vào AI cá nhân"
+              ],
+              "answer": "Dùng AI qua nền tảng của tỉnh, trung ương; không đưa hồ sơ người dân vào AI cá nhân"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "course": "/courses/course-v1:BanTCTW+NQ57-P1+2026-1/",
+  "questionCount": 3,
+  "lessons": [
+    {
+      "title": "1.1. Khoa học, công nghệ và nghiên cứu, phát triển",
+      "videos": [
+        {
+          "title": "Video phần 1",
+          "seconds": 286,
+          "timestamp": "04:46",
+          "questions": [
+            {
+              "text": "Đoạn video vừa xem khái quát mối quan hệ giữa nghiên cứu và khoa học bằng câu nào?",
+              "choices": [
+                "Nghiên cứu là hành trình, khoa học là các dấu mốc thành tựu đạt được trên hành trình đó.",
+                "Từ tri thức cơ bản đến sản phẩm có thể mất nhiều thập kỷ.",
+                "Doanh nghiệp là nguồn chi chủ yếu, Nhà nước là “bà đỡ” của nghiên cứu cơ bản.",
+                "Khách hàng đầu tiên là điều kiện để công nghệ được hoàn thiện."
+              ],
+              "answer": "Nghiên cứu là hành trình, khoa học là các dấu mốc thành tựu đạt được trên hành trình đó."
+            }
+          ]
+        },
+        {
+          "title": "Video phần 2",
+          "seconds": 293,
+          "timestamp": "04:53",
+          "questions": [
+            {
+              "text": "Theo đoạn video vừa xem, ASML đã làm gì trong cuộc khủng hoảng tài chính toàn cầu năm 2008?",
+              "choices": [
+                "Đưa EUV vào sản xuất chip hàng loạt",
+                "Giao hai thiết bị trình diễn cho imec và SUNY",
+                "Vẫn tiếp tục đầu tư cho chương trình EUV",
+                "Giao hệ thống tiền sản xuất đầu tiên cho Samsung"
+              ],
+              "answer": "Vẫn tiếp tục đầu tư cho chương trình EUV"
+            }
+          ]
+        },
+        {
+          "title": "Video phần 3",
+          "seconds": 179,
+          "timestamp": "02:59",
+          "questions": [
+            {
+              "text": "Theo đoạn video vừa xem, ở các nền kinh tế phát triển, Nhà nước giữ vai trò gì đối với nghiên cứu cơ bản?",
+              "choices": [
+                "Là nguồn chính cho nghiên cứu phát triển và thương mại hóa",
+                "Là chủ thể chính của phát triển công nghệ",
+                "Là nguồn chi chủ yếu cho nghiên cứu và phát triển",
+                "Là “bà đỡ” của nghiên cứu cơ bản"
+              ],
+              "answer": "Là “bà đỡ” của nghiên cứu cơ bản"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

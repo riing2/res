@@ -1,0 +1,7 @@
+node_modules/
+*.html
+*_files/
+*.download
+*.har
+browser/
+*.lnk

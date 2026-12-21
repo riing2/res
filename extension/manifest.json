@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Mốc câu hỏi CBCC",
+  "version": "1.2.0",
+  "description": "Xem mốc câu hỏi theo từng video và mở lại đoạn ngay trước câu hỏi trên CBCC.",
+  "content_scripts": [{
+    "matches": ["https://cbcc.binhdanhocvuso.gov.vn/courses/*"],
+    "js": ["bank.js", "timeline.js"],
+    "world": "MAIN",
+    "run_at": "document_idle"
+  }]
+}

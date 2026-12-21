@@ -1,0 +1,152 @@
+{
+  "section": 2,
+  "title": "Chuyên đề 2. Một số vấn đề phát sinh phổ biến trong triển khai Nghị quyết 57",
+  "url": "https://cbcc.binhdanhocvuso.gov.vn/courses/course-v1:BanTCTW+NQ57-P1+2026-1/courseware/d05afcfd7ff94a8aad4f2104571618a0/9549527e119e4a5ba6fe8cfcd07502cb/",
+  "questionCount": 12,
+  "questions": [
+    {
+      "number": 1,
+      "label": "Câu hỏi #6906df",
+      "text": "Trong ví dụ thủ tục cấp giấy phép xây dựng nhà ở của xã X, cán bộ chưa tự thực hiện thử thủ tục từ đầu đến cuối. Theo bảng hỏi của Vấn đề 18, việc cần làm là gì?",
+      "choices": [
+        "Đưa thêm thủ tục khác lên Cổng Dịch vụ công",
+        "Ghi “không áp dụng” và nêu căn cứ",
+        "Thiết lập chỉ số tỷ lệ hồ sơ hoàn tất trực tuyến và theo dõi hằng tháng",
+        "Đi thử từ nộp hồ sơ đến nhận kết quả, ghi lại các điểm vướng"
+      ],
+      "answer": "Đi thử từ nộp hồ sơ đến nhận kết quả, ghi lại các điểm vướng"
+    },
+    {
+      "number": 2,
+      "label": "Câu hỏi #eba59f",
+      "text": "Biểu hiện “giao nhiệm vụ chưa kèm điều kiện thực hiện” thuộc nhóm vấn đề nào?",
+      "choices": [
+        "Nhóm C – xác định ưu tiên, bài toán và công nghệ",
+        "Nhóm B – cách hiểu mục tiêu, chỉ tiêu",
+        "Nhóm F – phân vai, nguồn lực và hợp tác",
+        "Nhóm E – dữ liệu và an toàn thông tin"
+      ],
+      "answer": "Nhóm F – phân vai, nguồn lực và hợp tác"
+    },
+    {
+      "number": 3,
+      "label": "Câu hỏi #362d74",
+      "text": "Trong bốn phần trình bày mỗi vấn đề, phần nào nêu các bước cụ thể để xử lý vấn đề?",
+      "choices": [
+        "Biểu hiện và hệ quả",
+        "Bảng hỏi tự kiểm tra",
+        "Khung tóm tắt",
+        "Phương án khắc phục"
+      ],
+      "answer": "Phương án khắc phục"
+    },
+    {
+      "number": 4,
+      "label": "Câu hỏi #a86a9f",
+      "text": "Theo tài liệu, mỗi vấn đề trong 28 vấn đề được trình bày gồm bốn phần nào?",
+      "choices": [
+        "Nguyên văn; diễn giải; bài học quốc tế; thực tiễn Việt Nam",
+        "Nhận thức; năng lực; tổ chức thực hiện; điều kiện bảo đảm nguồn lực, thẩm quyền",
+        "Đầu ra; kết quả; tác động; khả năng nhân rộng",
+        "Khung tóm tắt; biểu hiện và hệ quả; phương án khắc phục; bảng hỏi tự kiểm tra"
+      ],
+      "answer": "Khung tóm tắt; biểu hiện và hệ quả; phương án khắc phục; bảng hỏi tự kiểm tra"
+    },
+    {
+      "number": 5,
+      "label": "Câu hỏi #ca0a79",
+      "text": "Theo tài liệu, mỗi bảng hỏi tự kiểm tra gồm những cột chính nào?",
+      "choices": [
+        "Câu hỏi tự kiểm tra; điều kiện đạt yêu cầu; việc cần làm nếu chưa đạt",
+        "Đầu ra (sản phẩm); kết quả (sử dụng); tác động (giá trị)",
+        "Biểu hiện; hệ quả; nội dung liên quan; công cụ áp dụng của từng vấn đề",
+        "Loại vấn đề; đối tượng chủ yếu; cấp xử lý chính của vấn đề"
+      ],
+      "answer": "Câu hỏi tự kiểm tra; điều kiện đạt yêu cầu; việc cần làm nếu chưa đạt"
+    },
+    {
+      "number": 6,
+      "label": "Câu hỏi #b3571c",
+      "text": "Theo tài liệu, phần “biểu hiện và hệ quả” của mỗi vấn đề được trình bày kèm theo những gì?",
+      "choices": [
+        "Cách hiểu đúng, cấp xử lý chính và việc đầu tiên",
+        "Số liệu, căn cứ từ văn bản chính thức và tình huống minh họa",
+        "Câu hỏi tự kiểm tra và điều kiện đạt yêu cầu tương ứng",
+        "Các bước khắc phục cụ thể theo thứ tự"
+      ],
+      "answer": "Số liệu, căn cứ từ văn bản chính thức và tình huống minh họa"
+    },
+    {
+      "number": 7,
+      "label": "Câu hỏi #0f80fc",
+      "text": "Theo tài liệu, khi nào cơ quan, đơn vị ghi “không áp dụng” cho một câu hỏi trong bảng hỏi tự kiểm tra?",
+      "choices": [
+        "Khi câu hỏi không áp dụng với loại nhiệm vụ hoặc có ngoại lệ có căn cứ pháp lý",
+        "Khi việc đáp ứng điều kiện đạt yêu cầu tốn nhiều thời gian và kinh phí của đơn vị",
+        "Khi đơn vị chưa có số liệu để trả lời câu hỏi trong kỳ tự kiểm tra",
+        "Khi câu hỏi đã được trả lời ở bảng hỏi của một vấn đề khác có liên quan"
+      ],
+      "answer": "Khi câu hỏi không áp dụng với loại nhiệm vụ hoặc có ngoại lệ có căn cứ pháp lý"
+    },
+    {
+      "number": 8,
+      "label": "Câu hỏi #d155a1",
+      "text": "Theo tài liệu, các điều kiện “đạt yêu cầu” trong bảng hỏi tự kiểm tra nên được hiểu thế nào?",
+      "choices": [
+        "Là quy định pháp luật phải tuân thủ nguyên văn",
+        "Là định hướng chung về điều kiện đạt",
+        "Là chỉ tiêu bắt buộc, giống nhau cho mọi loại nhiệm vụ",
+        "Là chỉ số tác động của cả chương trình"
+      ],
+      "answer": "Là định hướng chung về điều kiện đạt"
+    },
+    {
+      "number": 9,
+      "label": "Câu hỏi #d9fe10",
+      "text": "Theo bảng hỏi của Vấn đề 18 áp dụng cho ví dụ xã X, câu “cán bộ đã tự thực hiện thử thủ tục từ đầu đến cuối chưa?” đạt yêu cầu khi nào?",
+      "choices": [
+        "Đã thiết lập chỉ số và theo dõi hằng tháng",
+        "Đã thực hiện, có ghi nhận điểm vướng",
+        "Thủ tục đã có trên Cổng Dịch vụ công",
+        "Có số liệu và xu hướng tăng"
+      ],
+      "answer": "Đã thực hiện, có ghi nhận điểm vướng"
+    },
+    {
+      "number": 10,
+      "label": "Câu hỏi #84779f",
+      "text": "Trong ví dụ thủ tục cấp giấy phép xây dựng nhà ở của xã X, đơn vị chưa có số liệu về tỷ lệ hồ sơ hoàn tất trực tuyến. Theo bảng hỏi của Vấn đề 18, việc cần làm là gì?",
+      "choices": [
+        "Báo cáo thủ tục đã có trên Cổng Dịch vụ công",
+        "Ghi “không áp dụng” vì đây là thủ tục cấp xã",
+        "Thiết lập chỉ số tỷ lệ hồ sơ hoàn tất trực tuyến và theo dõi",
+        "Tổ chức đi thử hành trình từ nộp hồ sơ đến nhận kết quả"
+      ],
+      "answer": "Thiết lập chỉ số tỷ lệ hồ sơ hoàn tất trực tuyến và theo dõi"
+    },
+    {
+      "number": 11,
+      "label": "Câu hỏi #e8045a",
+      "text": "Biểu hiện “coi an toàn thông tin là việc làm sau” thuộc nhóm vấn đề nào?",
+      "choices": [
+        "Nhóm A – khái niệm",
+        "Nhóm E – dữ liệu và an toàn thông tin",
+        "Nhóm D – tổ chức thực hiện và đánh giá kết quả",
+        "Nhóm F – phân vai, nguồn lực và hợp tác"
+      ],
+      "answer": "Nhóm E – dữ liệu và an toàn thông tin"
+    },
+    {
+      "number": 12,
+      "label": "Câu hỏi #1307c7",
+      "text": "Biểu hiện “hiểu chi cho nghiên cứu và phát triển 2% GDP là chỉ ngân sách nhà nước” thuộc nhóm vấn đề nào?",
+      "choices": [
+        "Nhóm B – cách hiểu mục tiêu, chỉ tiêu",
+        "Nhóm E – dữ liệu và an toàn thông tin",
+        "Nhóm C – xác định ưu tiên, bài toán và công nghệ",
+        "Nhóm A – khái niệm"
+      ],
+      "answer": "Nhóm B – cách hiểu mục tiêu, chỉ tiêu"
+    }
+  ]
+}

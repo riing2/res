@@ -1,0 +1,296 @@
+{
+  "section": 4,
+  "title": "Chuyên đề 4. Một số vấn đề trọng tâm trong triển khai Nghị quyết 57",
+  "url": "https://cbcc.binhdanhocvuso.gov.vn/courses/course-v1:BanTCTW+NQ57-P1+2026-1/courseware/abc654736e4d40ccac75ba0ab7903ed6/cf626fb78be642d1aeaaf007b44e3285/",
+  "questionCount": 24,
+  "questions": [
+    {
+      "number": 1,
+      "label": "Câu hỏi #c93ff1",
+      "text": "Theo tài liệu, dữ liệu thuộc danh mục bí mật nhà nước (D3) chỉ được xử lý bằng AI trong trường hợp nào?",
+      "choices": [
+        "Trên mọi tầng hạ tầng nếu dữ liệu đã được khử định danh",
+        "Trên AI đám mây quốc tế có hợp đồng do cơ quan ký (T1+) nếu cam kết không huấn luyện",
+        "Trên hạ tầng của chính cơ quan (T3), khi hệ thống được phê duyệt cho cấp độ tương ứng",
+        "Trên nền tảng AI dùng chung trong nước (T2) nếu có mục đích phù hợp"
+      ],
+      "answer": "Trên hạ tầng của chính cơ quan (T3), khi hệ thống được phê duyệt cho cấp độ tương ứng"
+    },
+    {
+      "number": 2,
+      "label": "Câu hỏi #7a7755",
+      "text": "Theo bảng phân luồng dữ liệu trong tài liệu, dữ liệu cấp D2 – Hạn chế có được đưa vào AI đám mây quốc tế dùng tài khoản cá nhân (tầng T1) không?",
+      "choices": [
+        "Được phép nếu đã loại bỏ thông tin nhận dạng",
+        "Được phép",
+        "Được phép nếu có hợp đồng không dùng dữ liệu để huấn luyện",
+        "Không được phép"
+      ],
+      "answer": "Không được phép"
+    },
+    {
+      "number": 3,
+      "label": "Câu hỏi #38be62",
+      "text": "Quy trình năm bước xác định ưu tiên trong tài liệu bắt đầu bằng bước nào?",
+      "choices": [
+        "Xác định lợi thế",
+        "Xác định mục tiêu và khoảng trống",
+        "Lập ma trận ngành × công nghệ",
+        "Xác định điều kiện và chỉ số"
+      ],
+      "answer": "Xác định mục tiêu và khoảng trống"
+    },
+    {
+      "number": 4,
+      "label": "Câu hỏi #cc1c39",
+      "text": "Theo nguyên tắc phân định nhiệm vụ theo cấp trong tài liệu, cấp địa phương nên lựa chọn loại nhiệm vụ nào?",
+      "choices": [
+        "Sản phẩm chủ lực, đặc trưng, có khả năng thương mại hóa",
+        "Mô hình ngôn ngữ lớn tiếng Việt cho khu vực công",
+        "Chuỗi giá trị liên vùng",
+        "Công nghệ chiến lược, công nghệ lõi, nền tảng dùng chung"
+      ],
+      "answer": "Sản phẩm chủ lực, đặc trưng, có khả năng thương mại hóa"
+    },
+    {
+      "number": 5,
+      "label": "Câu hỏi #643fc6",
+      "text": "Câu hỏi đầu tiên trong năm câu hỏi nhận diện bài toán là gì?",
+      "choices": [
+        "Ai là doanh nghiệp, đơn vị sử dụng cam kết tiếp nhận?",
+        "Bài toán thuộc cấp nào và có trong danh mục ưu tiên nào của quốc gia?",
+        "Cần tri thức mới hay chỉ cần hoàn thiện công nghệ đã có nguyên lý, ở mức TRL nào?",
+        "Vấn đề cần giải quyết là gì, ai là người hưởng lợi, đo kết quả bằng chỉ số nào?"
+      ],
+      "answer": "Vấn đề cần giải quyết là gì, ai là người hưởng lợi, đo kết quả bằng chỉ số nào?"
+    },
+    {
+      "number": 6,
+      "label": "Câu hỏi #b5c205",
+      "text": "Trong ví dụ xã X, ai là người quyết định và chịu trách nhiệm cuối cùng?",
+      "choices": [
+        "Lãnh đạo UBND tỉnh quyết định vì tỉnh cung cấp nền tảng AI cho các xã",
+        "Nhà cung cấp công cụ AI chịu trách nhiệm về nội dung tóm tắt hồ sơ",
+        "Trợ lý AI chịu trách nhiệm vì đã tóm tắt hồ sơ",
+        "Cán bộ thụ lý chịu trách nhiệm nội dung trình; lãnh đạo UBND xã quyết định"
+      ],
+      "answer": "Cán bộ thụ lý chịu trách nhiệm nội dung trình; lãnh đạo UBND xã quyết định"
+    },
+    {
+      "number": 7,
+      "label": "Câu hỏi #119209",
+      "text": "Ở bước lập ma trận ngành × công nghệ, tài liệu yêu cầu lựa chọn công nghệ thế nào?",
+      "choices": [
+        "Chọn từ danh mục công nghệ chiến lược quốc gia; ngoài danh mục chỉ khi có đặc thù",
+        "Chọn công nghệ mới nhất trên thị trường quốc tế, kể cả ngoài danh mục",
+        "Mỗi địa phương tự xây dựng danh mục công nghệ chiến lược riêng của mình để chọn",
+        "Chọn công nghệ có chi phí đầu tư ban đầu thấp nhất trong các phương án"
+      ],
+      "answer": "Chọn từ danh mục công nghệ chiến lược quốc gia; ngoài danh mục chỉ khi có đặc thù"
+    },
+    {
+      "number": 8,
+      "label": "Câu hỏi #142c38",
+      "text": "Theo tài liệu, một bài toán tốt phải bắt đầu từ đâu?",
+      "choices": [
+        "Từ nguồn kinh phí sẵn có, sau đó xác định sản phẩm",
+        "Từ công nghệ mới nhất, sau đó tìm vấn đề để áp dụng",
+        "Từ danh mục công nghệ chiến lược, sau đó chọn vấn đề phù hợp",
+        "Từ vấn đề cần giải quyết, sau đó mới xác định giải pháp công nghệ"
+      ],
+      "answer": "Từ vấn đề cần giải quyết, sau đó mới xác định giải pháp công nghệ"
+    },
+    {
+      "number": 9,
+      "label": "Câu hỏi #addade",
+      "text": "Theo tài liệu, “AI ngầm” là gì và vì sao hình thành?",
+      "choices": [
+        "Là AI dùng trong hệ thống phục vụ nhiều người dân như tổng đài trả lời tự động",
+        "Là AI do cơ quan tự xây dựng trên hạ tầng riêng",
+        "Là dùng AI qua tài khoản cá nhân, ngoài kiểm soát của cơ quan, khi thiếu công cụ",
+        "Là AI chạy trên hạ tầng của cơ quan đã được phê duyệt cho dữ liệu cấp D3"
+      ],
+      "answer": "Là dùng AI qua tài khoản cá nhân, ngoài kiểm soát của cơ quan, khi thiếu công cụ"
+    },
+    {
+      "number": 10,
+      "label": "Câu hỏi #6fd0c6",
+      "text": "Một cơ quan triển khai trợ lý ảo trả lời người dân về dịch vụ công. Theo tài liệu, yêu cầu giám sát là gì?",
+      "choices": [
+        "AI không là căn cứ duy nhất; con người quyết định",
+        "Người có thẩm quyền rà soát toàn bộ nội dung trước khi ký ban hành",
+        "Đánh giá rủi ro trước khi triển khai; công bố là AI; giám sát vận hành",
+        "Người dùng tự kiểm chứng và chịu trách nhiệm"
+      ],
+      "answer": "Đánh giá rủi ro trước khi triển khai; công bố là AI; giám sát vận hành"
+    },
+    {
+      "number": 11,
+      "label": "Câu hỏi #8b2459",
+      "text": "Theo năm câu hỏi nhận diện bài toán, nếu đã có giải pháp công nghệ hoàn thiện, có sẵn trên thị trường thì bài toán chủ yếu thuộc loại nào?",
+      "choices": [
+        "Bài toán nghiên cứu cơ bản, cần tri thức mới",
+        "Bài toán chuyển đổi số hoặc đổi mới sáng tạo ứng dụng",
+        "Bài toán nghiên cứu ứng dụng ở mức TRL 3–4",
+        "Bài toán công nghệ chiến lược, cần đầu tư làm chủ"
+      ],
+      "answer": "Bài toán chuyển đổi số hoặc đổi mới sáng tạo ứng dụng"
+    },
+    {
+      "number": 12,
+      "label": "Câu hỏi #d7c98a",
+      "text": "Theo tài liệu, quan điểm “thúc đẩy, không cấm đoán” trong sử dụng AI có nghĩa là gì?",
+      "choices": [
+        "Cung cấp công cụ hợp pháp, an toàn để cán bộ không phải dùng AI ngầm",
+        "Cho phép cán bộ dùng mọi công cụ AI với mọi loại dữ liệu",
+        "Không cần đánh giá rủi ro khi dùng AI",
+        "Để AI thay thế quyết định của người có thẩm quyền khi cần nhanh"
+      ],
+      "answer": "Cung cấp công cụ hợp pháp, an toàn để cán bộ không phải dùng AI ngầm"
+    },
+    {
+      "number": 13,
+      "label": "Câu hỏi #7ae39b",
+      "text": "Theo bảng ví dụ phân loại bài toán trong tài liệu, vấn đề “người dân phải khai báo lại thông tin khi làm thủ tục” là loại bài toán nào?",
+      "choices": [
+        "Công nghệ chiến lược, vì cần năng lực nghiên cứu và hạ tầng tính toán",
+        "Chuyển đổi số, vì công nghệ đã sẵn có, trọng tâm là quy trình và dữ liệu",
+        "Đổi mới sáng tạo kết hợp chuyển đổi số, vì cần truy xuất nguồn gốc",
+        "Khoa học, công nghệ, vì cần tri thức và công nghệ mới"
+      ],
+      "answer": "Chuyển đổi số, vì công nghệ đã sẵn có, trọng tâm là quy trình và dữ liệu"
+    },
+    {
+      "number": 14,
+      "label": "Câu hỏi #f08c81",
+      "text": "Theo tài liệu, một hệ thống AI do cơ quan triển khai nhưng chỉ một cán bộ sử dụng có cần đánh giá rủi ro không?",
+      "choices": [
+        "Không, vì chỉ hệ thống phục vụ nhiều người dân mới cần đánh giá rủi ro",
+        "Chỉ cần khi đã có khiếu nại của người dân về kết quả xử lý",
+        "Có, vì một hệ thống do một cán bộ dùng vẫn có thể ảnh hưởng nhiều người dân",
+        "Không, nếu công cụ đặt trên hạ tầng của chính cơ quan (tầng T3)"
+      ],
+      "answer": "Có, vì một hệ thống do một cán bộ dùng vẫn có thể ảnh hưởng nhiều người dân"
+    },
+    {
+      "number": 15,
+      "label": "Câu hỏi #40240d",
+      "text": "Một cán bộ muốn đưa kế hoạch công tác (không có thông tin cá nhân, không mật, chưa công khai) vào AI đám mây quốc tế dùng tài khoản cá nhân. Theo tài liệu, điều kiện là gì?",
+      "choices": [
+        "Chỉ khi đã loại bỏ thông tin nhận dạng",
+        "Được phép không cần điều kiện",
+        "Chỉ khi hệ thống được phê duyệt cho cấp độ tương ứng",
+        "Nghiêm cấm trong mọi trường hợp"
+      ],
+      "answer": "Chỉ khi đã loại bỏ thông tin nhận dạng"
+    },
+    {
+      "number": 16,
+      "label": "Câu hỏi #7f36af",
+      "text": "Nhóm nào sau đây thuộc tám nhóm điều kiện hỗ trợ mà tài liệu nêu?",
+      "choices": [
+        "Tuyên truyền, phổ biến",
+        "Mua sắm công, đặt hàng",
+        "Thi đua, khen thưởng",
+        "Số hóa dữ liệu"
+      ],
+      "answer": "Mua sắm công, đặt hàng"
+    },
+    {
+      "number": 17,
+      "label": "Câu hỏi #9db9c2",
+      "text": "Theo bảng ví dụ phân loại bài toán trong tài liệu, “mô hình ngôn ngữ lớn tiếng Việt cho khu vực công” là loại bài toán nào?",
+      "choices": [
+        "Chuyển đổi số, vì đã có sẵn công cụ AI dùng chung",
+        "Khoa học, công nghệ thuộc nhóm công nghệ chiến lược",
+        "Đổi mới sáng tạo kết hợp chuyển đổi số",
+        "Đổi mới sáng tạo dựa trên công nghệ sẵn có trên thị trường"
+      ],
+      "answer": "Khoa học, công nghệ thuộc nhóm công nghệ chiến lược"
+    },
+    {
+      "number": 18,
+      "label": "Câu hỏi #dd73f7",
+      "text": "Trong ví dụ cán bộ một cửa xã X muốn dùng trợ lý AI miễn phí để tóm tắt 30 hồ sơ đất đai, hồ sơ có họ tên, số định danh, địa chỉ thửa đất thuộc cấp dữ liệu nào?",
+      "choices": [
+        "D0 – Công khai",
+        "D3 – Bảo vệ đặc biệt",
+        "D1 – Nội bộ",
+        "D2 – Hạn chế"
+      ],
+      "answer": "D2 – Hạn chế"
+    },
+    {
+      "number": 19,
+      "label": "Câu hỏi #664ff6",
+      "text": "Một nhiệm vụ đang trình diễn nguyên mẫu trong môi trường vận hành. Theo thang mức độ sẵn sàng công nghệ trong tài liệu, nhiệm vụ ở mức nào và cần gì?",
+      "choices": [
+        "TRL 3–4; tương ứng nghiên cứu ứng dụng",
+        "TRL 7–8; cần khách hàng đầu tiên, tiêu chuẩn",
+        "TRL 9; mở rộng thị trường hoặc chuyển đổi số",
+        "TRL 5–6; phù hợp cơ chế thử nghiệm có kiểm soát"
+      ],
+      "answer": "TRL 7–8; cần khách hàng đầu tiên, tiêu chuẩn"
+    },
+    {
+      "number": 20,
+      "label": "Câu hỏi #2a1861",
+      "text": "Cán bộ dùng AI để tra cứu, tóm tắt, soạn bản nháp phục vụ công việc của riêng mình. Theo tài liệu, mức giám sát cần có là gì?",
+      "choices": [
+        "Người dùng tự kiểm chứng và chịu trách nhiệm",
+        "AI không là căn cứ duy nhất; con người quyết định",
+        "Người có thẩm quyền rà soát toàn bộ trước khi ký",
+        "Đánh giá rủi ro trước; công bố là AI; giám sát vận hành"
+      ],
+      "answer": "Người dùng tự kiểm chứng và chịu trách nhiệm"
+    },
+    {
+      "number": 21,
+      "label": "Câu hỏi #7f044e",
+      "text": "Theo nguyên tắc tập trung nguồn lực trong tài liệu, nguồn lực nên ưu tiên cho nhiệm vụ nào?",
+      "choices": [
+        "Nhiệm vụ sử dụng công nghệ mới nhất hiện có trên thị trường quốc tế",
+        "Nhiệm vụ có nhiều đơn vị, địa phương tham gia nhất",
+        "Nhiệm vụ có nhu cầu thực tế, đơn vị sử dụng, sản phẩm rõ và khả năng dẫn dắt",
+        "Nhiệm vụ được chia đều cho mọi ngành, lĩnh vực, địa phương để không bỏ sót"
+      ],
+      "answer": "Nhiệm vụ có nhu cầu thực tế, đơn vị sử dụng, sản phẩm rõ và khả năng dẫn dắt"
+    },
+    {
+      "number": 22,
+      "label": "Câu hỏi #7b4eff",
+      "text": "Theo tài liệu, quy tắc cốt lõi khi sử dụng AI trong công vụ là gì?",
+      "choices": [
+        "Loại công việc quyết định hạ tầng, công cụ được dùng; loại dữ liệu quyết định mức giám sát của con người",
+        "Loại dữ liệu quyết định hạ tầng, công cụ được dùng; loại công việc quyết định mức giám sát của con người",
+        "Chi phí quyết định hạ tầng, công cụ được dùng; cấp hành chính quyết định mức độ giám sát",
+        "Công cụ phổ biến nhất quyết định hạ tầng được dùng; người dùng tự quyết định mức độ giám sát"
+      ],
+      "answer": "Loại dữ liệu quyết định hạ tầng, công cụ được dùng; loại công việc quyết định mức giám sát của con người"
+    },
+    {
+      "number": 23,
+      "label": "Câu hỏi #63be28",
+      "text": "Trong ví dụ Thủ đô, khoảng chênh lệch GRDP năm 2030 giữa kịch bản tăng đều 8%/năm và kịch bản tăng đều 11%/năm nên được hiểu thế nào?",
+      "choices": [
+        "Là phần tác động đã xác định của riêng khoa học, công nghệ, chuyển đổi số",
+        "Là dự báo chính thức về GRDP của Thủ đô năm 2030",
+        "Là mục tiêu tăng trưởng mới được giao cho Thủ đô đến năm 2030",
+        "Là bài tập mô phỏng khoảng cách cần động lực mới tạo ra, không phải dự báo"
+      ],
+      "answer": "Là bài tập mô phỏng khoảng cách cần động lực mới tạo ra, không phải dự báo"
+    },
+    {
+      "number": 24,
+      "label": "Câu hỏi #a496f2",
+      "text": "Trong ví dụ xã X, kết luận đúng về trợ lý AI miễn phí dùng tài khoản cá nhân là gì?",
+      "choices": [
+        "Tầng T2, được phép nếu có mục đích, căn cứ xử lý phù hợp",
+        "Tầng T1, không được phép với dữ liệu D2; chuyển sang nền tảng AI dùng chung (T2)",
+        "Tầng T1, được phép vì chỉ tóm tắt hồ sơ để cán bộ tham khảo, không ra quyết định",
+        "Tầng T1+, được phép nếu cơ quan đã ký hợp đồng cam kết không huấn luyện"
+      ],
+      "answer": "Tầng T1, không được phép với dữ liệu D2; chuyển sang nền tảng AI dùng chung (T2)"
+    }
+  ]
+}
